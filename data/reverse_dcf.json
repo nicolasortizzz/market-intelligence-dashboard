@@ -1,658 +1,658 @@
 {
- "generatedAt": "2026-12-04T15:15:51Z",
+ "generatedAt": "2026-12-04T22:47:21Z",
  "quotes": {
   "META": {
-   "price": 631.18,
+   "price": 625.7,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "UNH": {
-   "price": 365.46,
+   "price": 362.16,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "DIS": {
-   "price": 131.13,
+   "price": 130.03,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "NIO": {
-   "price": 2.4713,
+   "price": 2.4,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "YPF": {
-   "price": 31.71,
+   "price": 33.25,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "GGAL": {
-   "price": 25.67,
+   "price": 27.37,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "MU": {
-   "price": 706.3665,
+   "price": 727.08,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ASML": {
-   "price": 1327.8199,
+   "price": 1323.35,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "VST": {
-   "price": 128.8,
+   "price": 129.05,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ABEV": {
-   "price": 2.765,
+   "price": 2.81,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "UBER": {
-   "price": 65.71,
+   "price": 64.56,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "BE": {
-   "price": 211.235,
+   "price": 215.51,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AVGO": {
-   "price": 314.36,
+   "price": 317.18,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "VIST": {
-   "price": 48.885,
+   "price": 50.21,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "TSM": {
-   "price": 358.485,
+   "price": 358.41,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "SPCX": {
-   "price": 131.44,
+   "price": 132.01,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "005930.KS": {
-   "price": 152.29,
-   "priceLocal": 201000.0,
+   "price": 143.0466,
+   "priceLocal": 188800.0,
    "currencyLocal": "KRW",
    "fx": 1319.850013887603,
    "fxDate": "2026-12-04",
    "fxSource": "ECB euro reference rates, KRW/EUR divided by USD/EUR (data-api.ecb.europa.eu EXR)",
-   "priceDate": "2026-12-03",
+   "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "000660.KS": {
-   "price": 1012.9939,
-   "priceLocal": 1337000.0,
+   "price": 949.3503,
+   "priceLocal": 1253000.0,
    "currencyLocal": "KRW",
    "fx": 1319.850013887603,
    "fxDate": "2026-12-04",
    "fxSource": "ECB euro reference rates, KRW/EUR divided by USD/EUR (data-api.ecb.europa.eu EXR)",
-   "priceDate": "2026-12-03",
+   "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "GOOGL": {
-   "price": 287.15,
+   "price": 285.39,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "XOM": {
-   "price": 161.595,
+   "price": 162.3,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "CVX": {
-   "price": 211.47,
+   "price": 212.31,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "COP": {
-   "price": 136.98,
+   "price": 137.33,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "EOG": {
-   "price": 149.15,
+   "price": 149.91,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "OXY": {
-   "price": 53.96,
+   "price": 54.56,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "DVN": {
-   "price": 43.15,
+   "price": 43.59,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "SLB": {
-   "price": 48.195,
+   "price": 48.43,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "PBR": {
-   "price": 16.2514,
+   "price": 16.49,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "PRIO3.SA": {
-   "price": 10.7554,
-   "priceLocal": 60.29999923706055,
+   "price": 10.5385,
+   "priceLocal": 60.0,
    "currencyLocal": "BRL",
-   "fx": 5.6065,
-   "fxDate": "2026-12-03",
+   "fx": 5.6934,
+   "fxDate": "2026-12-04",
    "fxSource": "Banco Central do Brasil PTAX selling rate (olinda.bcb.gov.br)",
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "CEG": {
-   "price": 251.56,
+   "price": 248.05,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "NRG": {
-   "price": 98.9,
+   "price": 99.39,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AXIA3.SA": {
-   "price": 8.7577,
-   "priceLocal": 49.099998474121094,
+   "price": 8.4536,
+   "priceLocal": 48.130001068115234,
    "currencyLocal": "BRL",
-   "fx": 5.6065,
-   "fxDate": "2026-12-03",
+   "fx": 5.6934,
+   "fxDate": "2026-12-04",
    "fxSource": "Banco Central do Brasil PTAX selling rate (olinda.bcb.gov.br)",
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "EQTL3.SA": {
-   "price": 6.6476,
-   "priceLocal": 37.27000045776367,
+   "price": 6.418,
+   "priceLocal": 36.540000915527344,
    "currencyLocal": "BRL",
-   "fx": 5.6065,
-   "fxDate": "2026-12-03",
+   "fx": 5.6934,
+   "fxDate": "2026-12-04",
    "fxSource": "Banco Central do Brasil PTAX selling rate (olinda.bcb.gov.br)",
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "CMIG4.SA": {
-   "price": 1.9959,
-   "priceLocal": 11.1899995803833,
+   "price": 1.9637,
+   "priceLocal": 11.180000305175781,
    "currencyLocal": "BRL",
-   "fx": 5.6065,
-   "fxDate": "2026-12-03",
+   "fx": 5.6934,
+   "fxDate": "2026-12-04",
    "fxSource": "Banco Central do Brasil PTAX selling rate (olinda.bcb.gov.br)",
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "TAEE11.SA": {
-   "price": 7.1078,
-   "priceLocal": 39.849998474121094,
+   "price": 6.8764,
+   "priceLocal": 39.150001525878906,
    "currencyLocal": "BRL",
-   "fx": 5.6065,
-   "fxDate": "2026-12-03",
+   "fx": 5.6934,
+   "fxDate": "2026-12-04",
    "fxSource": "Banco Central do Brasil PTAX selling rate (olinda.bcb.gov.br)",
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "CPFE3.SA": {
-   "price": 7.7499,
-   "priceLocal": 43.45000076293945,
+   "price": 7.6229,
+   "priceLocal": 43.400001525878906,
    "currencyLocal": "BRL",
-   "fx": 5.6065,
-   "fxDate": "2026-12-03",
+   "fx": 5.6934,
+   "fxDate": "2026-12-04",
    "fxSource": "Banco Central do Brasil PTAX selling rate (olinda.bcb.gov.br)",
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "EGIE3.SA": {
-   "price": 4.6589,
-   "priceLocal": 26.1200008392334,
+   "price": 4.5316,
+   "priceLocal": 25.799999237060547,
    "currencyLocal": "BRL",
-   "fx": 5.6065,
-   "fxDate": "2026-12-03",
+   "fx": 5.6934,
+   "fxDate": "2026-12-04",
    "fxSource": "Banco Central do Brasil PTAX selling rate (olinda.bcb.gov.br)",
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "CPLE3.SA": {
-   "price": 2.7771,
+   "price": 2.7347,
    "priceLocal": 15.569999694824219,
    "currencyLocal": "BRL",
-   "fx": 5.6065,
-   "fxDate": "2026-12-03",
+   "fx": 5.6934,
+   "fxDate": "2026-12-04",
    "fxSource": "Banco Central do Brasil PTAX selling rate (olinda.bcb.gov.br)",
    "priceDate": "2026-12-03",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "NEE": {
-   "price": 88.335,
+   "price": 87.44,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "DUK": {
-   "price": 132.59,
+   "price": 132.17,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "SO": {
-   "price": 96.82,
+   "price": 95.82,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AEP": {
-   "price": 130.515,
+   "price": 129.68,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "BEP": {
-   "price": 34.82,
+   "price": 34.49,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "GEV": {
-   "price": 779.42,
+   "price": 785.17,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "FSLR": {
-   "price": 151.34,
+   "price": 149.66,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "CCJ": {
-   "price": 66.265,
+   "price": 66.05,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "OKLO": {
-   "price": 20.94,
+   "price": 19.76,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "SMR": {
-   "price": 3.65,
+   "price": 3.56,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "MRK": {
-   "price": 146.0699,
+   "price": 144.56,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "BMY": {
-   "price": 64.655,
+   "price": 64.88,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "PFE": {
-   "price": 28.8951,
+   "price": 28.86,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "JNJ": {
-   "price": 269.7903,
+   "price": 268.29,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AZN": {
-   "price": 190.59,
+   "price": 189.13,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ABBV": {
-   "price": 288.78,
+   "price": 289.55,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "LLY": {
-   "price": 1409.71,
+   "price": 1424.0699,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "MA": {
-   "price": 674.84,
+   "price": 668.06,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "V": {
-   "price": 434.995,
+   "price": 430.97,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "PM": {
-   "price": 192.5101,
+   "price": 190.62,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "PG": {
-   "price": 177.72,
+   "price": 175.88,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AAPL": {
-   "price": 347.5,
+   "price": 345.87,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "MSFT": {
-   "price": 455.36,
+   "price": 450.0,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AMZN": {
-   "price": 254.37,
+   "price": 254.52,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "NVDA": {
-   "price": 137.58,
+   "price": 138.81,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "KO": {
-   "price": 95.69,
+   "price": 95.72,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "PEP": {
-   "price": 139.85,
+   "price": 138.17,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "COST": {
-   "price": 1112.8199,
+   "price": 1105.04,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "HD": {
-   "price": 362.34,
+   "price": 356.79,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ORCL": {
-   "price": 100.3,
+   "price": 97.52,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "NKE": {
-   "price": 36.1451,
+   "price": 34.74,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "MELI": {
-   "price": 1473.3362,
+   "price": 1479.54,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AMGN": {
-   "price": 486.74,
+   "price": 485.35,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "GILD": {
-   "price": 175.165,
+   "price": 174.92,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "MO": {
-   "price": 79.13,
+   "price": 79.28,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "CAT": {
-   "price": 583.925,
+   "price": 586.44,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "DE": {
-   "price": 675.3399,
+   "price": 670.16,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "GE": {
-   "price": 337.14,
+   "price": 336.82,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "LMT": {
-   "price": 627.52,
+   "price": 627.11,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ADI": {
-   "price": 351.14,
+   "price": 350.09,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AMAT": {
-   "price": 319.38,
+   "price": 321.6,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ANET": {
-   "price": 191.47,
+   "price": 196.05,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ADP": {
-   "price": 323.535,
+   "price": 320.06,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ABNB": {
-   "price": 180.67,
+   "price": 180.46,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "DHR": {
-   "price": 230.99,
+   "price": 232.6,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "ISRG": {
-   "price": 427.3158,
+   "price": 421.63,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "LRCX": {
-   "price": 194.425,
+   "price": 196.5,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "MDLZ": {
-   "price": 67.365,
+   "price": 66.53,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "PANW": {
-   "price": 462.625,
+   "price": 466.61,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "RTX": {
-   "price": 209.05,
+   "price": 206.26,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "SPGI": {
-   "price": 472.2642,
+   "price": 469.16,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "TMO": {
-   "price": 697.375,
+   "price": 705.92,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "VRSN": {
-   "price": 340.82,
+   "price": 337.42,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "BABA": {
-   "price": 85.76,
+   "price": 85.38,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "SAP": {
-   "price": 206.475,
+   "price": 204.46,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "JPM": {
-   "price": 319.215,
+   "price": 317.85,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "GS": {
-   "price": 824.38,
+   "price": 819.5,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "SCHW": {
-   "price": 90.99,
+   "price": 89.89,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "AXP": {
-   "price": 312.15,
+   "price": 309.04,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "IBKR": {
-   "price": 75.12,
+   "price": 75.04,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "BA": {
-   "price": 172.66,
+   "price": 169.49,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "NVO": {
-   "price": 41.795,
+   "price": 41.23,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "SONY": {
-   "price": 26.665,
+   "price": 26.27,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   },
   "BBD": {
-   "price": 2.52,
+   "price": 2.5,
    "priceDate": "2026-12-04",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"

@@ -36,7 +36,7 @@
    "gapChangeQ": 0.52,
    "phase": "sobrecalentamiento",
    "source": "FRED CPIAUCSL, GDPC1, GDPPOT (CBO). Gap CBO como proxy del output gap OECD (OECD EO es semestral).",
-   "fetchedAt": "2026-12-04T12:21"
+   "fetchedAt": "2026-12-04T19:50"
   }
  },
  "forecasts": {

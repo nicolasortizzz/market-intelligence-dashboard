@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-20T03:17:06Z",
+ "generatedAt": "2026-12-04T15:17:42Z",
  "periods": 5,
  "companies": {
   "META": {
@@ -1441,7 +1441,7 @@
    "source": "SEC EDGAR XBRL companyfacts (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, USD; 10-K/20-F)",
    "accn": [
     "0000006281-22-000250",
-    "0000006281-25-000153"
+    "0000006281-26-000089"
    ]
   },
   "AMAT": {

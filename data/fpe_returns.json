@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-20T03:19:26+00:00",
+  "generatedAt": "2026-12-04T15:21:24+00:00",
   "title": "Forward P/E vs subsequent returns \u2014 EWZ / EWY / MCHI",
   "methodology": [
     "ETF-native historical Forward P/E for EWZ/EWY is not published as a continuous public series (Yahoo forwardPE is null for these ETFs).",
@@ -62,8 +62,8 @@
         "url": "https://www.msci.com/documents/10199/c35f1892-7d15-2c28-efe8-9122cf361772"
       },
       "yahoo_trailing": {
-        "trailingPE": 9.435769,
-        "asof_price": 29.51,
+        "trailingPE": 0.23978585,
+        "asof_price": 31.235,
         "source": "Yahoo Finance info.trailingPE (ETF-native trailing P/E, not forward)"
       },
       "damodaran_fpe": [
@@ -298,8 +298,8 @@
         {
           "asof": "2017-01-05",
           "fpe": 24.86,
-          "ret": 0.236163,
-          "ret_total": 0.236163,
+          "ret": 0.236164,
+          "ret_total": 0.236164,
           "window_start": "2016-12-31",
           "window_end": "2017-12-31",
           "fpe_source": "Damodaran countrystats (countrystats16.xls)",
@@ -308,8 +308,8 @@
         {
           "asof": "2018-01-05",
           "fpe": 25.16,
-          "ret": -0.025186,
-          "ret_total": -0.025186,
+          "ret": -0.025185,
+          "ret_total": -0.025185,
           "window_start": "2017-12-31",
           "window_end": "2018-12-31",
           "fpe_source": "Damodaran countrystats (countrystats17.xls)",
@@ -318,8 +318,8 @@
         {
           "asof": "2019-01-05",
           "fpe": 22.64,
-          "ret": 0.276668,
-          "ret_total": 0.276668,
+          "ret": 0.276667,
+          "ret_total": 0.276667,
           "window_start": "2018-12-31",
           "window_end": "2019-12-31",
           "fpe_source": "Damodaran countrystats (countrystats18.xls)",
@@ -383,6 +383,16 @@
           "window_start": "2024-12-31",
           "window_end": "2025-12-31",
           "fpe_source": "Damodaran countrystats (countrystats24.xls)",
+          "fpe_method": "Damodaran median firm Forward PE"
+        },
+        {
+          "asof": "2026-01-05",
+          "fpe": 9.17,
+          "ret": -0.007004,
+          "ret_total": -0.007004,
+          "window_start": "2025-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats.xls)",
           "fpe_method": "Damodaran median firm Forward PE"
         }
       ],
@@ -451,7 +461,7 @@
           "asof": "2019-01-05",
           "fpe": 22.64,
           "ret": 0.045618,
-          "ret_total": 0.249833,
+          "ret_total": 0.249832,
           "window_start": "2018-12-31",
           "window_end": "2023-12-31",
           "fpe_source": "Damodaran countrystats (countrystats18.xls)",
@@ -475,6 +485,16 @@
           "window_start": "2020-12-31",
           "window_end": "2025-12-31",
           "fpe_source": "Damodaran countrystats (countrystats20.xls)",
+          "fpe_method": "Damodaran median firm Forward PE"
+        },
+        {
+          "asof": "2022-01-05",
+          "fpe": 13.01,
+          "ret": 0.08859,
+          "ret_total": 0.528606,
+          "window_start": "2021-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats21.xls)",
           "fpe_method": "Damodaran median firm Forward PE"
         }
       ],
@@ -512,8 +532,8 @@
         {
           "asof": "2025-03-31",
           "fpe": 7.56,
-          "ret": 0.565802,
-          "ret_total": 0.565802,
+          "ret": 0.565801,
+          "ret_total": 0.565801,
           "window_start": "2025-03-31",
           "window_end": "2026-03-31",
           "fpe_source": "Siblis Research free API (IBOV pe-forward)",
@@ -542,8 +562,8 @@
         {
           "asof": "2025-12-30",
           "fpe": 9.25,
-          "ret": -0.08257,
-          "ret_total": -0.08257,
+          "ret": 0.034324,
+          "ret_total": 0.034324,
           "window_start": "2025-11-30",
           "window_end": "2026-11-30",
           "fpe_source": "Siblis Research free API (IBOV pe-forward)",
@@ -599,8 +619,8 @@
         {
           "asof": "2017-01-05",
           "fpe": 24.86,
-          "ret": 0.236163,
-          "ret_total": 0.236163,
+          "ret": 0.236164,
+          "ret_total": 0.236164,
           "window_start": "2016-12-31",
           "window_end": "2017-12-31",
           "fpe_source": "Damodaran countrystats (countrystats16.xls)",
@@ -610,8 +630,8 @@
         {
           "asof": "2018-01-05",
           "fpe": 25.16,
-          "ret": -0.025186,
-          "ret_total": -0.025186,
+          "ret": -0.025185,
+          "ret_total": -0.025185,
           "window_start": "2017-12-31",
           "window_end": "2018-12-31",
           "fpe_source": "Damodaran countrystats (countrystats17.xls)",
@@ -621,8 +641,8 @@
         {
           "asof": "2019-01-05",
           "fpe": 22.64,
-          "ret": 0.276668,
-          "ret_total": 0.276668,
+          "ret": 0.276667,
+          "ret_total": 0.276667,
           "window_start": "2018-12-31",
           "window_end": "2019-12-31",
           "fpe_source": "Damodaran countrystats (countrystats18.xls)",
@@ -731,8 +751,8 @@
         {
           "asof": "2025-03-31",
           "fpe": 7.56,
-          "ret": 0.565802,
-          "ret_total": 0.565802,
+          "ret": 0.565801,
+          "ret_total": 0.565801,
           "window_start": "2025-03-31",
           "window_end": "2026-03-31",
           "fpe_source": "Siblis Research free API (IBOV pe-forward)",
@@ -764,13 +784,24 @@
         {
           "asof": "2025-12-30",
           "fpe": 9.25,
-          "ret": -0.08257,
-          "ret_total": -0.08257,
+          "ret": 0.034324,
+          "ret_total": 0.034324,
           "window_start": "2025-11-30",
           "window_end": "2026-11-30",
           "fpe_source": "Siblis Research free API (IBOV pe-forward)",
           "fpe_method": "Index-level Forward P/E (aggregate)",
           "series": "siblis"
+        },
+        {
+          "asof": "2026-01-05",
+          "fpe": 9.17,
+          "ret": -0.007004,
+          "ret_total": -0.007004,
+          "window_start": "2025-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats.xls)",
+          "fpe_method": "Damodaran median firm Forward PE",
+          "series": "damodaran"
         }
       ],
       "points_5y": [
@@ -844,7 +875,7 @@
           "asof": "2019-01-05",
           "fpe": 22.64,
           "ret": 0.045618,
-          "ret_total": 0.249833,
+          "ret_total": 0.249832,
           "window_start": "2018-12-31",
           "window_end": "2023-12-31",
           "fpe_source": "Damodaran countrystats (countrystats18.xls)",
@@ -872,33 +903,44 @@
           "fpe_source": "Damodaran countrystats (countrystats20.xls)",
           "fpe_method": "Damodaran median firm Forward PE",
           "series": "damodaran"
+        },
+        {
+          "asof": "2022-01-05",
+          "fpe": 13.01,
+          "ret": 0.08859,
+          "ret_total": 0.528606,
+          "window_start": "2021-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats21.xls)",
+          "fpe_method": "Damodaran median firm Forward PE",
+          "series": "damodaran"
         }
       ],
       "regression_1y_damodaran": {
-        "slope": -0.008767264954852846,
-        "intercept": 0.2392792688530908,
-        "r2": 0.09630329222541523,
-        "n": 13,
+        "slope": -0.007730952850069098,
+        "intercept": 0.20722437139166866,
+        "r2": 0.08019019305390818,
+        "n": 14,
         "x_min": 7.92,
         "x_max": 53.66,
-        "implied_at_current": 0.17282340049530623
+        "implied_at_current": 0.14862374878814488
       },
       "regression_5y_damodaran": {
-        "slope": -0.003282447882577184,
-        "intercept": 0.09370390796572498,
-        "r2": 0.2484052006629931,
-        "n": 9,
-        "x_min": 17.11,
+        "slope": -0.0036154679081205035,
+        "intercept": 0.10519870403773116,
+        "r2": 0.3012997697516119,
+        "n": 10,
+        "x_min": 13.01,
         "x_max": 53.66,
-        "implied_at_current": 0.06882295301578992
+        "implied_at_current": 0.07779345729417773
       },
-      "price_asof": "2026-11-30",
-      "price_last": 29.510000228881836,
+      "price_asof": "2026-12-31",
+      "price_last": 31.25,
       "n": {
         "damodaran": 14,
         "siblis": 9,
-        "1y_dam": 13,
-        "5y_dam": 9,
+        "1y_dam": 14,
+        "5y_dam": 10,
         "1y_sib": 7,
         "5y_sib": 0
       },
@@ -932,7 +974,8 @@
           "2022",
           "2023",
           "2024",
-          "2025"
+          "2025",
+          "2026"
         ],
         "damodaran_5y_scatter": [
           "2012",
@@ -943,7 +986,8 @@
           "2018",
           "2019",
           "2020",
-          "2021"
+          "2021",
+          "2022"
         ],
         "siblis_all": [
           "2023-12-28",
@@ -984,8 +1028,8 @@
         "url": "https://www.msci.com/documents/10199/255599/msci-korea-index.pdf"
       },
       "yahoo_trailing": {
-        "trailingPE": 9.160959,
-        "asof_price": 134.59,
+        "trailingPE": 6.867068,
+        "asof_price": 147.36,
         "source": "Yahoo Finance info.trailingPE (ETF-native trailing P/E, not forward)"
       },
       "damodaran_fpe": [
@@ -1220,8 +1264,8 @@
         {
           "asof": "2017-01-05",
           "fpe": 16.66,
-          "ret": 0.449717,
-          "ret_total": 0.449717,
+          "ret": 0.449718,
+          "ret_total": 0.449718,
           "window_start": "2016-12-31",
           "window_end": "2017-12-31",
           "fpe_source": "Damodaran countrystats (countrystats16.xls)",
@@ -1306,6 +1350,16 @@
           "window_end": "2025-12-31",
           "fpe_source": "Damodaran countrystats (countrystats24.xls)",
           "fpe_method": "Damodaran median firm Forward PE"
+        },
+        {
+          "asof": "2026-01-05",
+          "fpe": 12.27,
+          "ret": 0.515532,
+          "ret_total": 0.515532,
+          "window_start": "2025-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats.xls)",
+          "fpe_method": "Damodaran median firm Forward PE"
         }
       ],
       "points_5y_damodaran": [
@@ -1332,8 +1386,8 @@
         {
           "asof": "2015-01-05",
           "fpe": 21.19,
-          "ret": 0.044539,
-          "ret_total": 0.243401,
+          "ret": 0.04454,
+          "ret_total": 0.243402,
           "window_start": "2014-12-31",
           "window_end": "2019-12-31",
           "fpe_source": "Damodaran countrystats (countrystats14.xls)",
@@ -1397,6 +1451,16 @@
           "window_start": "2020-12-31",
           "window_end": "2025-12-31",
           "fpe_source": "Damodaran countrystats (countrystats20.xls)",
+          "fpe_method": "Damodaran median firm Forward PE"
+        },
+        {
+          "asof": "2022-01-05",
+          "fpe": 12.89,
+          "ret": 0.15522,
+          "ret_total": 1.057223,
+          "window_start": "2021-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats21.xls)",
           "fpe_method": "Damodaran median firm Forward PE"
         }
       ],
@@ -1464,8 +1528,8 @@
         {
           "asof": "2025-12-30",
           "fpe": 10.43,
-          "ret": 0.514393,
-          "ret_total": 0.514393,
+          "ret": 0.628713,
+          "ret_total": 0.628713,
           "window_start": "2025-11-30",
           "window_end": "2026-11-30",
           "fpe_source": "Siblis Research free API (KOSPI pe-forward)",
@@ -1521,8 +1585,8 @@
         {
           "asof": "2017-01-05",
           "fpe": 16.66,
-          "ret": 0.449717,
-          "ret_total": 0.449717,
+          "ret": 0.449718,
+          "ret_total": 0.449718,
           "window_start": "2016-12-31",
           "window_end": "2017-12-31",
           "fpe_source": "Damodaran countrystats (countrystats16.xls)",
@@ -1686,13 +1750,24 @@
         {
           "asof": "2025-12-30",
           "fpe": 10.43,
-          "ret": 0.514393,
-          "ret_total": 0.514393,
+          "ret": 0.628713,
+          "ret_total": 0.628713,
           "window_start": "2025-11-30",
           "window_end": "2026-11-30",
           "fpe_source": "Siblis Research free API (KOSPI pe-forward)",
           "fpe_method": "Index-level Forward P/E (aggregate)",
           "series": "siblis"
+        },
+        {
+          "asof": "2026-01-05",
+          "fpe": 12.27,
+          "ret": 0.515532,
+          "ret_total": 0.515532,
+          "window_start": "2025-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats.xls)",
+          "fpe_method": "Damodaran median firm Forward PE",
+          "series": "damodaran"
         }
       ],
       "points_5y": [
@@ -1721,8 +1796,8 @@
         {
           "asof": "2015-01-05",
           "fpe": 21.19,
-          "ret": 0.044539,
-          "ret_total": 0.243401,
+          "ret": 0.04454,
+          "ret_total": 0.243402,
           "window_start": "2014-12-31",
           "window_end": "2019-12-31",
           "fpe_source": "Damodaran countrystats (countrystats14.xls)",
@@ -1794,33 +1869,44 @@
           "fpe_source": "Damodaran countrystats (countrystats20.xls)",
           "fpe_method": "Damodaran median firm Forward PE",
           "series": "damodaran"
+        },
+        {
+          "asof": "2022-01-05",
+          "fpe": 12.89,
+          "ret": 0.15522,
+          "ret_total": 1.057223,
+          "window_start": "2021-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats21.xls)",
+          "fpe_method": "Damodaran median firm Forward PE",
+          "series": "damodaran"
         }
       ],
       "regression_1y_damodaran": {
-        "slope": -0.027309441410890645,
-        "intercept": 0.555644784656143,
-        "r2": 0.11519154718012481,
-        "n": 13,
+        "slope": -0.03184887888060253,
+        "intercept": 0.6477371735719414,
+        "r2": 0.14982461826465732,
+        "n": 14,
         "x_min": 9.5,
         "x_max": 21.2,
-        "implied_at_current": 0.4464070190125804
+        "implied_at_current": 0.5203416580495313
       },
       "regression_5y_damodaran": {
-        "slope": 0.0034227418523643067,
-        "intercept": -0.020557668385423063,
-        "r2": 0.027041502705510534,
-        "n": 9,
+        "slope": -0.004420066033033438,
+        "intercept": 0.13069660264361976,
+        "r2": 0.043907825527254585,
+        "n": 10,
         "x_min": 12.74,
         "x_max": 21.2,
-        "implied_at_current": -0.006866700975965836
+        "implied_at_current": 0.11301633851148601
       },
-      "price_asof": "2026-11-30",
-      "price_last": 134.58999633789062,
+      "price_asof": "2026-12-31",
+      "price_last": 147.33999633789062,
       "n": {
         "damodaran": 14,
         "siblis": 9,
-        "1y_dam": 13,
-        "5y_dam": 9,
+        "1y_dam": 14,
+        "5y_dam": 10,
         "1y_sib": 7,
         "5y_sib": 0
       },
@@ -1854,7 +1940,8 @@
           "2022",
           "2023",
           "2024",
-          "2025"
+          "2025",
+          "2026"
         ],
         "damodaran_5y_scatter": [
           "2012",
@@ -1865,7 +1952,8 @@
           "2018",
           "2019",
           "2020",
-          "2021"
+          "2021",
+          "2022"
         ],
         "siblis_all": [
           "2023-12-28",
@@ -1906,8 +1994,8 @@
         "url": "https://www.msci.com/documents/10199/255599/msci-china-index.pdf"
       },
       "yahoo_trailing": {
-        "trailingPE": 10.622138,
-        "asof_price": 47.02,
+        "trailingPE": 10.827005,
+        "asof_price": 46.71,
         "source": "Yahoo Finance info.trailingPE (ETF-native trailing P/E, not forward)"
       },
       "damodaran_fpe": [
@@ -2142,8 +2230,8 @@
         {
           "asof": "2017-01-05",
           "fpe": 57.52,
-          "ret": 0.546698,
-          "ret_total": 0.546698,
+          "ret": 0.546697,
+          "ret_total": 0.546697,
           "window_start": "2016-12-31",
           "window_end": "2017-12-31",
           "fpe_source": "Damodaran countrystats (countrystats16.xls)",
@@ -2228,6 +2316,16 @@
           "window_end": "2025-12-31",
           "fpe_source": "Damodaran countrystats (countrystats24.xls)",
           "fpe_method": "Damodaran median firm Forward PE"
+        },
+        {
+          "asof": "2026-01-05",
+          "fpe": 26.46,
+          "ret": -0.217254,
+          "ret_total": -0.217254,
+          "window_start": "2025-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats.xls)",
+          "fpe_method": "Damodaran median firm Forward PE"
         }
       ],
       "points_5y_damodaran": [
@@ -2235,7 +2333,7 @@
           "asof": "2012-01-05",
           "fpe": 24.57,
           "ret": 0.040591,
-          "ret_total": 0.220215,
+          "ret_total": 0.220216,
           "window_start": "2011-12-31",
           "window_end": "2016-12-31",
           "fpe_source": "Damodaran countrystats (countrystats12.xls)",
@@ -2275,7 +2373,7 @@
           "asof": "2017-01-05",
           "fpe": 57.52,
           "ret": 0.089486,
-          "ret_total": 0.53491,
+          "ret_total": 0.534909,
           "window_start": "2016-12-31",
           "window_end": "2021-12-31",
           "fpe_source": "Damodaran countrystats (countrystats16.xls)",
@@ -2319,6 +2417,16 @@
           "window_start": "2020-12-31",
           "window_end": "2025-12-31",
           "fpe_source": "Damodaran countrystats (countrystats20.xls)",
+          "fpe_method": "Damodaran median firm Forward PE"
+        },
+        {
+          "asof": "2022-01-05",
+          "fpe": 24.94,
+          "ret": -0.037192,
+          "ret_total": -0.172611,
+          "window_start": "2021-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats21.xls)",
           "fpe_method": "Damodaran median firm Forward PE"
         }
       ],
@@ -2382,6 +2490,16 @@
           "window_end": "2026-09-30",
           "fpe_source": "Siblis Research free API (SSE pe-forward)",
           "fpe_method": "Index-level Forward P/E (aggregate)"
+        },
+        {
+          "asof": "2025-12-31",
+          "fpe": 14.93,
+          "ret": -0.217254,
+          "ret_total": -0.217254,
+          "window_start": "2025-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Siblis Research free API (SSE pe-forward)",
+          "fpe_method": "Index-level Forward P/E (aggregate)"
         }
       ],
       "points_5y_siblis": [],
@@ -2433,8 +2551,8 @@
         {
           "asof": "2017-01-05",
           "fpe": 57.52,
-          "ret": 0.546698,
-          "ret_total": 0.546698,
+          "ret": 0.546697,
+          "ret_total": 0.546697,
           "window_start": "2016-12-31",
           "window_end": "2017-12-31",
           "fpe_source": "Damodaran countrystats (countrystats16.xls)",
@@ -2594,6 +2712,28 @@
           "fpe_source": "Siblis Research free API (SSE pe-forward)",
           "fpe_method": "Index-level Forward P/E (aggregate)",
           "series": "siblis"
+        },
+        {
+          "asof": "2025-12-31",
+          "fpe": 14.93,
+          "ret": -0.217254,
+          "ret_total": -0.217254,
+          "window_start": "2025-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Siblis Research free API (SSE pe-forward)",
+          "fpe_method": "Index-level Forward P/E (aggregate)",
+          "series": "siblis"
+        },
+        {
+          "asof": "2026-01-05",
+          "fpe": 26.46,
+          "ret": -0.217254,
+          "ret_total": -0.217254,
+          "window_start": "2025-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats.xls)",
+          "fpe_method": "Damodaran median firm Forward PE",
+          "series": "damodaran"
         }
       ],
       "points_5y": [
@@ -2601,7 +2741,7 @@
           "asof": "2012-01-05",
           "fpe": 24.57,
           "ret": 0.040591,
-          "ret_total": 0.220215,
+          "ret_total": 0.220216,
           "window_start": "2011-12-31",
           "window_end": "2016-12-31",
           "fpe_source": "Damodaran countrystats (countrystats12.xls)",
@@ -2645,7 +2785,7 @@
           "asof": "2017-01-05",
           "fpe": 57.52,
           "ret": 0.089486,
-          "ret_total": 0.53491,
+          "ret_total": 0.534909,
           "window_start": "2016-12-31",
           "window_end": "2021-12-31",
           "fpe_source": "Damodaran countrystats (countrystats16.xls)",
@@ -2695,34 +2835,45 @@
           "fpe_source": "Damodaran countrystats (countrystats20.xls)",
           "fpe_method": "Damodaran median firm Forward PE",
           "series": "damodaran"
+        },
+        {
+          "asof": "2022-01-05",
+          "fpe": 24.94,
+          "ret": -0.037192,
+          "ret_total": -0.172611,
+          "window_start": "2021-12-31",
+          "window_end": "2026-12-31",
+          "fpe_source": "Damodaran countrystats (countrystats21.xls)",
+          "fpe_method": "Damodaran median firm Forward PE",
+          "series": "damodaran"
         }
       ],
       "regression_1y_damodaran": {
-        "slope": 0.00043999391569176456,
-        "intercept": 0.05846843742510011,
-        "r2": 0.0009671960885052622,
-        "n": 13,
+        "slope": 0.0010014550977956004,
+        "intercept": 0.019173071405762937,
+        "r2": 0.004574923298916622,
+        "n": 14,
         "x_min": 20.4,
         "x_max": 78.27,
-        "implied_at_current": 0.06256918071934736
+        "implied_at_current": 0.028506632917217934
       },
       "regression_5y_damodaran": {
-        "slope": 0.0027278990423613737,
-        "intercept": -0.07785305924030897,
-        "r2": 0.467746394726854,
-        "n": 9,
+        "slope": 0.0028546722072628097,
+        "intercept": -0.08540530510404878,
+        "r2": 0.5008083786846906,
+        "n": 10,
         "x_min": 22.17,
         "x_max": 78.27,
-        "implied_at_current": -0.05242904016550097
+        "implied_at_current": -0.058799760132359394
       },
-      "price_asof": "2026-11-30",
-      "price_last": 47.02000045776367,
+      "price_asof": "2026-12-31",
+      "price_last": 46.709999084472656,
       "n": {
         "damodaran": 14,
         "siblis": 9,
-        "1y_dam": 13,
-        "5y_dam": 9,
-        "1y_sib": 6,
+        "1y_dam": 14,
+        "5y_dam": 10,
+        "1y_sib": 7,
         "5y_sib": 0
       },
       "years": {
@@ -2755,7 +2906,8 @@
           "2022",
           "2023",
           "2024",
-          "2025"
+          "2025",
+          "2026"
         ],
         "damodaran_5y_scatter": [
           "2012",
@@ -2766,7 +2918,8 @@
           "2018",
           "2019",
           "2020",
-          "2021"
+          "2021",
+          "2022"
         ],
         "siblis_all": [
           "2023-12-29",
@@ -2785,7 +2938,8 @@
           "2024-12-31",
           "2025-03-31",
           "2025-06-30",
-          "2025-09-30"
+          "2025-09-30",
+          "2025-12-31"
         ]
       }
     }

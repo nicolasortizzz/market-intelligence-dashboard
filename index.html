@@ -30,6 +30,7 @@
   <button data-tab="activity">Company Activity</button>
   <button data-tab="macro">Macro</button>
   <button data-tab="valuation">Valuation &amp; M&amp;A</button>
+  <button data-tab="comparativo">Comparativo</button>
   <button data-tab="fpe">Forward P/E</button>
   <button data-tab="tesis">Tesis / Decisión</button>
   <span class="ink" id="ink"></span>
@@ -171,11 +172,29 @@
   </div>
   <div class="card"><p class="muted small" id="fpeSrc" style="margin:0"></p></div>
 </section>
+<section id="comparativo" class="tab">
+  <div class="card"><h3 style="margin:0">Scoring fundamental comparativo</h3>
+    <p class="muted small" style="margin:4px 0 0">El modelo de los notebooks, aplicado a cada empresa del tablero contra sus pares: 8 métricas de Yahoo Finance, normalización min-max por grupo e índice compuesto ponderado. Elegí una empresa para ver su puesto, su puntaje y el desglose por métrica, o recorré el ranking completo de cada sector. <b>No es asesoramiento.</b></p>
+    <div id="peerMeta" class="muted small" style="margin-top:8px"></div>
+    <div id="peerWeights" class="peer-weights"></div>
+  </div>
+  <div class="card"><div class="card-h"><h3>Tu empresa y sus pares</h3><div class="filters"><select id="peerCo" aria-label="Empresa"></select><select id="peerSec" aria-label="Grupo de pares"></select></div></div>
+    <div class="kpis mini" id="peerK"></div>
+    <div id="peerChart" class="chart tall sk"></div>
+    <p class="muted small" id="peerChartNote" style="margin:6px 0 0"></p>
+  </div>
+  <div class="card"><div class="card-h"><h3>Ranking del grupo</h3><span class="muted small" id="peerRankSub"></span></div><div id="peerList" class="peer-list"></div></div>
+  <div class="grid g2">
+    <div class="card"><div class="card-h"><h3 id="peerBreakT">Desglose por métrica</h3></div><div id="peerBreak"></div><p class="muted small" id="peerBreakNote" style="margin:8px 0 0"></p></div>
+    <div class="card"><div class="card-h"><h3>Mapa de scores por métrica</h3><span class="muted small">0 → 1 por grupo · ★ = tu empresa</span></div><div id="peerHeat" class="chart tall sk"></div></div>
+  </div>
+  <div class="card"><div class="card-h"><h3>Valores crudos del grupo</h3><span class="muted small">* = imputado para el score</span></div><div class="tablewrap"><table id="peerTbl" class="vt"></table></div><p class="muted small" id="peerTblNote" style="margin:10px 0 0"></p></div>
+</section>
 <section id="tesis" class="tab">
   <div class="card"><h3 style="margin:0">Tesis / Decisión: asistente de compra</h3><p class="muted small" style="margin:4px 0 0">Paso a paso según la conclusión de la tesina: <b>Ciclo</b> (hoy, año+1, año+2) → <b>Fair value</b> (DCF, CEDEARs BYMA) → <b>Markowitz</b> (fit con tu cartera) + nota de smart money. Solo compra; estimaciones de modelo, no asesoramiento.</p></div>
   <ol class="tesis-steps" id="tSteps"></ol>
   <div class="card tesis-step" id="tWiz"></div>
-  <div class="card" id="tHub"><h3 style="margin:0 0 8px">Explorar libremente</h3><div class="hub"><button class="chip" data-go="valuation">DCF y valuaciones</button><button class="chip" data-go="fpe">Forward P/E EWZ·EWY·MCHI</button><button class="chip" data-go="macro">Macro</button><button class="chip" data-go="portfolio">Portfolio / Markowitz</button><button class="chip" data-go="company">Empresa</button><button class="chip" data-go="risk">Riesgo</button></div></div>
+  <div class="card" id="tHub"><h3 style="margin:0 0 8px">Explorar libremente</h3><div class="hub"><button class="chip" data-go="valuation">DCF y valuaciones</button><button class="chip" data-go="comparativo">Scoring comparativo</button><button class="chip" data-go="fpe">Forward P/E EWZ·EWY·MCHI</button><button class="chip" data-go="macro">Macro</button><button class="chip" data-go="portfolio">Portfolio / Markowitz</button><button class="chip" data-go="company">Empresa</button><button class="chip" data-go="risk">Riesgo</button></div></div>
 </section>
 </main>
 <footer><p id="foot"></p><p>Data snapshot from Yahoo Finance (yfinance), SEC EDGAR, U.S. Treasury and BCRA. For educational and portfolio purposes only — <b>not investment advice</b>.</p></footer>
@@ -186,4 +205,5 @@
 <script src="wacc_hist.js"></script>
 <script src="tesis.js"></script>
 <script src="fpe_returns.js"></script>
+<script src="comparativo.js"></script>
 </body></html>

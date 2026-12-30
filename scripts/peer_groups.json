@@ -1,0 +1,144 @@
+{
+  "_comment": "Grupos de pares del scoring fundamental comparativo. Cada grupo combina la lista del notebook sectorial (columna 'notebook', sin cambios) + tickers agregados para cubrir TODAS las empresas del tablero ('added_dashboard': tickers de valuation_summary.json que no estaban en ningun notebook) + competidores directos agregados a mano ('added_peers'). El dueño puede editar estas listas y re-correr scripts/fetch_peer_scores.py. Grupos de notebooks SIN ninguna empresa del tablero (no se fetchean): cripto_blockchain, etfs, real_estate_construccion_infraestructura, telecomunicaciones_medios.",
+  "groups": {
+    "aeroespacial_defensa_aviacion": {
+      "name": "Aeroespacial, defensa y aviación",
+      "notebook": "aeroespacial_defensa_aviacion.ipynb",
+      "tickers": ["RTX", "GE", "LMT", "NOC", "HON", "AAL", "DAL", "ASR", "ASTS", "SATL"],
+      "added_dashboard": ["BA", "SPCX"],
+      "added_peers": ["RKLB"],
+      "notes": "BA: aeroespacial/defensa directo. SPCX = SpaceX (privada, sin datos en Yahoo: no rankea, se muestran sus pares). RKLB (Rocket Lab): comp directa de lanzamiento espacial."
+    },
+    "autos_electricos_movilidad": {
+      "name": "Autos eléctricos y movilidad",
+      "notebook": "autos_electricos_movilidad.ipynb",
+      "tickers": ["TSLA", "NIO", "XPEV", "BIDU", "GM", "F", "HOG"],
+      "added_dashboard": [],
+      "added_peers": [],
+      "notes": "Del tablero: NIO. Sin cambios."
+    },
+    "consumo_defensivo": {
+      "name": "Consumo defensivo",
+      "notebook": "consumo_defensivo.ipynb",
+      "tickers": ["PG", "PEP", "KO", "COKE", "KHC", "IFF", "MDLZ", "SYY", "PM", "MO", "WBA", "ABEV", "AKO.B", "FMX"],
+      "added_dashboard": [],
+      "added_peers": [],
+      "notes": "Del tablero: PG, PEP, KO, PM, MO, MDLZ, ABEV. Sin cambios. AKO.B se fetchea como AKO-B si Yahoo lo requiere."
+    },
+    "consumo_discrecional": {
+      "name": "Consumo discrecional",
+      "notebook": "consumo_discrecional.ipynb",
+      "tickers": ["HD", "WMT", "TGT", "BKNG", "ABNB", "FIVE", "ANF", "DECK", "AAP", "DIS", "EA", "PINS", "ARCO", "ADS", "UL"],
+      "added_dashboard": ["COST", "NKE", "SONY"],
+      "added_peers": [],
+      "notes": "COST: retail mayorista junto a WMT/TGT/HD. NKE: indumentaria deportiva junto a DECK/ANF. SONY: gaming + entretenimiento junto a DIS/EA."
+    },
+    "e_commerce": {
+      "name": "E-commerce",
+      "notebook": "e_commerce.ipynb",
+      "tickers": ["MELI", "BABA", "PDD", "EBAY", "GLOB"],
+      "added_dashboard": [],
+      "added_peers": [],
+      "notes": "Del tablero: MELI, BABA. Sin cambios."
+    },
+    "energia": {
+      "name": "Energía",
+      "notebook": "energia.ipynb",
+      "tickers": ["XOM", "CVX", "SLB", "RIG", "HAL", "BKR", "OXY", "EQNR", "VST", "PBR", "OLN", "OKLO", "ICLN", "FSLR", "BE"],
+      "added_dashboard": ["COP", "EOG", "DVN", "VIST", "YPF", "PRIO3.SA", "GEV", "SMR"],
+      "added_peers": [],
+      "notes": "COP/EOG/DVN: E&P independientes junto a OXY/EQNR. VIST/YPF/PRIO3.SA: oil & gas latam junto a PBR (también en grupo latam). GEV: equipamiento eléctrico junto a SLB/HAL/BKR. SMR: nuclear modular pre-revenue junto a OKLO."
+    },
+    "finanzas_bancos_pagos": {
+      "name": "Finanzas, bancos y pagos",
+      "notebook": "finanzas_bancos_pagos.ipynb",
+      "tickers": ["JPM", "BAC", "GS", "MS", "C", "V", "MA", "AXP", "PYPL", "SLM", "BX", "AIG", "AER", "UPST", "COIN", "MSTR", "BBD", "ITUB", "NU", "ING", "AEG"],
+      "added_dashboard": ["GGAL", "SCHW", "IBKR", "SPGI"],
+      "added_peers": [],
+      "notes": "GGAL: banco argentino junto a BBD/ITUB/NU (también en grupo latam). SCHW/IBKR: brokers junto a MS/GS. SPGI: ratings/datos junto a BX/AER."
+    },
+    "industrial_manufactura": {
+      "name": "Industrial y manufactura",
+      "notebook": "industrial_manufactura.ipynb",
+      "tickers": ["GLW", "AVY", "ADP", "FI", "GT"],
+      "added_dashboard": ["CAT", "DE"],
+      "added_peers": [],
+      "notes": "CAT/DE: maquinaria pesada (construcción, minería, agro)."
+    },
+    "latinoamerica_brasil_mexico": {
+      "name": "Latinoamérica (Brasil y México)",
+      "notebook": "latinoamerica_brasil_mexico.ipynb",
+      "tickers": ["ITUB", "BBD", "PBR", "VALE", "NU", "FMX", "ASR", "ABEV", "ADGO"],
+      "added_dashboard": ["YPF", "VIST", "PRIO3.SA", "GGAL"],
+      "added_peers": [],
+      "notes": "YPF/VIST/PRIO3.SA: oil & gas latam junto a PBR (grupo primario: energía). GGAL: banco argentino junto a ITUB/BBD/NU (grupo primario: finanzas)."
+    },
+    "mineria_metales_litio": {
+      "name": "Minería, metales y litio",
+      "notebook": "mineria_metales_litio.ipynb",
+      "tickers": ["AEM", "NEM", "GFI", "HMY", "KGC", "HL", "SLV", "GLD", "GOLD", "LAC", "LAAC", "VALE", "ECL"],
+      "added_dashboard": ["CCJ"],
+      "added_peers": ["UEC", "DNN", "NXE", "UUUU"],
+      "notes": "CCJ: uranio (mina + 49% Westinghouse). UEC/DNN/NXE/UUUU: mineras de uranio agregadas como comps directas (el grupo del notebook es oro/plata/litio)."
+    },
+    "robotica_ia_computacion_cuantica": {
+      "name": "Robótica, IA y computación cuántica",
+      "notebook": "robotica_ia_computacion_cuantica.ipynb",
+      "tickers": ["IONQ", "RGTI", "QBTS", "QUBT", "ARQQ", "AI", "PLTR", "ISRG"],
+      "added_dashboard": [],
+      "added_peers": [],
+      "notes": "Del tablero: ISRG. Sin cambios."
+    },
+    "salud_farmaceutica_biotech": {
+      "name": "Salud, farma y biotech",
+      "notebook": "salud_farmaceutica_biotech.ipynb",
+      "tickers": ["UNH", "PFE", "ABBV", "ABT", "AMGN", "GILD", "LLY", "BMY", "MRK", "AZN", "GSK", "CVS", "MOH", "DHR", "IBB"],
+      "added_dashboard": ["JNJ", "TMO", "NVO"],
+      "added_peers": [],
+      "notes": "JNJ: farma diversificada + medtech. TMO: herramientas de life sciences junto a DHR. NVO: GLP-1 junto a LLY."
+    },
+    "semiconductores": {
+      "name": "Semiconductores",
+      "notebook": "semiconductores.ipynb",
+      "tickers": ["NVDA", "AMD", "AMAT", "ASML", "AVGO", "QCOM", "ADI", "ARM", "ALAB", "LRCX", "SMH", "INTC"],
+      "added_dashboard": ["MU", "TSM", "005930.KS", "000660.KS"],
+      "added_peers": [],
+      "notes": "MU/000660.KS: memoria DRAM/NAND. TSM: foundry líder. 005930.KS: Samsung (memoria + foundry + electrónica)."
+    },
+    "software_cloud_internet": {
+      "name": "Software, cloud e internet",
+      "notebook": "software_cloud_internet.ipynb",
+      "tickers": ["MSFT", "GOOGL", "META", "AAPL", "AMZN", "ORCL", "CRM", "ADBE", "NOW", "PANW", "CRWD", "ACN", "IBM", "INFY", "WIX", "TEAM", "BB"],
+      "added_dashboard": ["ANET", "VRSN", "SAP"],
+      "added_peers": [],
+      "notes": "ANET: networking cloud junto a PANW/CRWD (infra). VRSN: registro .com/.net (infra de internet). SAP: ERP empresarial junto a ORCL/CRM."
+    },
+    "utilities_energia_electrica": {
+      "name": "Utilities y energía eléctrica",
+      "notebook": null,
+      "tickers": ["CEG", "NRG", "NEE", "DUK", "SO", "AEP", "EQTL3.SA", "CMIG4.SA", "CPFE3.SA", "CPLE3.SA", "TAEE11.SA", "AXIA3.SA", "EGIE3.SA", "BEP", "VST"],
+      "added_dashboard": [],
+      "added_peers": ["EXC", "SRE", "XEL", "PEG", "ED", "ETR"],
+      "notes": "Grupo NUEVO (sin notebook): no había sector de utilities. VST también está en energía (grupo primario: utilities). EXC/SRE/XEL/PEG/ED/ETR: utilities reguladas de EEUU como comps externos."
+    },
+    "movilidad_delivery": {
+      "name": "Movilidad y delivery (plataformas)",
+      "notebook": null,
+      "tickers": ["UBER"],
+      "added_dashboard": [],
+      "added_peers": ["LYFT", "DASH", "GRAB", "CART"],
+      "notes": "Grupo NUEVO (sin notebook): UBER no encajaba en ningún sector (marketplace de movilidad/delivery/freight). LYFT/DASH/GRAB/CART: comps directas de ride-hailing y delivery."
+    }
+  },
+  "primary": {
+    "YPF": "energia",
+    "VIST": "energia",
+    "PRIO3.SA": "energia",
+    "GGAL": "finanzas_bancos_pagos",
+    "VST": "utilities_energia_electrica"
+  },
+  "yahoo_aliases": {
+    "FI": "FISV"
+  },
+  "_aliases_comment": "FI (Fiserv en el notebook industrial) cotiza como FISV en Yahoo desde 2025; 'FI' quedo como cascara vacia. AKO.B se resuelve solo (AKO-B)."
+}

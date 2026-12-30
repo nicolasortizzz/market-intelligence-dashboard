@@ -130,3 +130,26 @@ table.mx .cheap{color:var(--up)}table.mx .rich{color:var(--dn)}table.mx .def{dis
 @media(max-width:640px){.tesis-steps li{flex:1 1 40%;padding:6px 8px;font-size:12px}}
 .wz-sec{margin-top:10px}.wz-sec table{width:100%;border-collapse:collapse;margin-top:6px}.wz-sec td,.wz-sec th{padding:4px 6px;border-bottom:1px solid var(--bd);text-align:left;vertical-align:top}
 .wz-sec tr.sec-fav td:first-child{color:#16a34a;font-weight:600}.wz-sec tr.sec-avo td:first-child{color:#dc2626;font-weight:600}
+/* Comparativo: scoring fundamental vs pares */
+.peer-weights{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.peer-w{font-size:12px;padding:4px 10px;border-radius:20px;background:var(--bg2);border:1px solid var(--bd);white-space:nowrap}
+.peer-w b{color:var(--ac2)}
+.peer-list{display:flex;flex-direction:column;gap:6px;max-height:520px;overflow:auto;padding-right:4px}
+.peer-row{display:grid;grid-template-columns:52px minmax(0,1fr) minmax(60px,180px) 64px auto;gap:10px;align-items:center;padding:9px 12px;border-radius:10px;background:var(--bg2);font-size:13px}
+.peer-row.hi{background:#5b8cff1f;outline:1.5px solid var(--ac)}
+.peer-row.clk{cursor:pointer;transition:transform .15s}.peer-row.clk:hover{transform:translateX(3px)}
+.peer-rk{font:700 13px "JetBrains Mono";color:var(--mu)}
+.peer-id{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.peer-bar{height:8px;background:color-mix(in srgb,var(--bd) 60%,transparent);border-radius:8px;overflow:hidden}
+.peer-bar span{display:block;height:100%;border-radius:8px}
+.peer-bar.big{height:10px;margin:5px 0}
+.peer-sc{text-align:right;font-variant-numeric:tabular-nums}
+.peer-miss{font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px;background:#5b8cff22;color:var(--ac);white-space:nowrap}
+.peer-miss.warn{background:#f59e0b22;color:#f59e0b}
+.peer-m{padding:9px 0;border-top:1px solid var(--bd)}
+.peer-m:first-child{border-top:0;padding-top:0}
+.peer-mh{display:flex;justify-content:space-between;gap:8px;font-size:13px}
+.peer-mf{display:flex;justify-content:space-between;gap:8px}
+#peerTbl tr.hi td{background:#5b8cff1f}
+#peerCo{max-width:300px}#peerSec{max-width:320px}
+@media(max-width:720px){.peer-row{grid-template-columns:44px minmax(0,1fr) 58px;grid-auto-rows:auto}.peer-bar{display:none}.peer-miss{display:none}#peerCo,#peerSec{max-width:none;width:100%}}

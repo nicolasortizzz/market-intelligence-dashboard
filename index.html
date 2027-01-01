@@ -98,6 +98,10 @@
 <section id="valuation" class="tab">
   <div class="card vhead"><div><h3 style="margin:0">Valuation &amp; M&amp;A workbench</h3><p class="muted small" style="margin:4px 0 0">DCF / residual income (banks) · trading comps · precedent transactions · scenarios · Monte Carlo. Projections are <b>model estimates</b>, not forecasts or advice.</p></div><div class="vpick-row"><div class="vind"><label class="vpick-l" for="vInd">Industry</label><select id="vInd" aria-label="Filter companies by industry"><option value="All">All industries</option></select></div><div class="vpick" id="vPick"><label class="vpick-l" for="vPickIn">Company</label><div class="vpick-box"><span class="vpick-ico" aria-hidden="true">&#128269;</span><input id="vPickIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="vPickList" autocomplete="off" spellcheck="false" placeholder="Search by name or ticker…"><span class="vpick-cur" id="vPickCur"></span></div><ul class="vpick-list" id="vPickList" role="listbox"></ul></div></div></div>
   <details class="card vcov" id="vCov"><summary><span class="vcov-t">Companies with the full valuation workbench <span class="vcov-n" id="vCovN"></span></span><span class="muted small vcov-h">DCF / residual income / DDM, comps, scenarios, Monte Carlo · click a company to open its analysis</span></summary><div class="vcov-f" id="vCovF"></div><div id="vCovG"></div></details>
+  <div class="card" id="vRankBox"><div class="card-h"><h3>Ranking por upside implícito</h3><div class="filters"><select id="vRankSort" aria-label="Ordenar por"><option value="tri">Upside triangulado</option><option value="base">Upside caso base</option></select><div class="seg" id="vRankDir"><button data-k="desc" class="on">Mayor primero</button><button data-k="asc">Menor primero</button></div><select id="vRankSec" aria-label="Filtrar por sector"></select><select id="vRankCtry" aria-label="Filtrar por país"></select></div></div>
+  <p class="muted small" id="vRankSub" style="margin:0 0 10px"></p>
+  <div id="vRankList" class="vrank-list"></div>
+  <p class="muted small" id="vRankNote" style="margin:10px 0 0"></p></div>
   <div class="kpis" id="vK"></div>
   <div class="grid g2">
     <div class="card"><div class="card-h"><h3>DCF assumptions</h3><div class="filters"><select id="vScen"></select><button class="chip" id="vReset">Reset</button></div></div><div id="vSliders" class="vsliders"></div></div>
@@ -174,11 +178,12 @@
 </section>
 <section id="comparativo" class="tab">
   <div class="card"><h3 style="margin:0">Scoring fundamental comparativo</h3>
-    <p class="muted small" style="margin:4px 0 0">El modelo de los notebooks, aplicado a cada empresa del tablero contra sus pares: 8 métricas de Yahoo Finance, normalización min-max por grupo e índice compuesto ponderado. Elegí una empresa para ver su puesto, su puntaje y el desglose por métrica, o recorré el ranking completo de cada sector. <b>No es asesoramiento.</b></p>
+    <p class="muted small" style="margin:4px 0 0">El modelo de los notebooks, aplicado a cada empresa del tablero contra sus pares: 8 métricas de Yahoo Finance, normalización min-max por grupo e índice compuesto ponderado. Elegí una empresa para ver su puesto, su puntaje y el desglose por métrica, o recorré el ranking completo de cada sector. Con el filtro por país el índice se recalcula solo entre pares de esa región (comparar China con USA no es manzanas con manzanas). <b>No es asesoramiento.</b></p>
     <div id="peerMeta" class="muted small" style="margin-top:8px"></div>
     <div id="peerWeights" class="peer-weights"></div>
   </div>
-  <div class="card"><div class="card-h"><h3>Tu empresa y sus pares</h3><div class="filters"><select id="peerCo" aria-label="Empresa"></select><select id="peerSec" aria-label="Grupo de pares"></select></div></div>
+  <div class="card"><div class="card-h"><h3>Tu empresa y sus pares</h3><div class="filters"><select id="peerCo" aria-label="Empresa"></select><select id="peerSec" aria-label="Grupo de pares"></select><select id="peerCtry" aria-label="Filtrar por país"></select></div></div>
+    <div id="peerWarn" class="peer-warn" style="display:none"></div>
     <div class="kpis mini" id="peerK"></div>
     <div id="peerChart" class="chart tall sk"></div>
     <p class="muted small" id="peerChartNote" style="margin:6px 0 0"></p>

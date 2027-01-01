@@ -391,3 +391,73 @@ function drawCov(){const box=$("#vCov");if(!box)return;const T=vFull().filter(t=
 document.addEventListener("click",e=>{const f=e.target.closest("#vCovF [data-m]");if(f){vCovM=f.dataset.m;drawCov();return}
   const a=e.target.closest("#vCovG a[data-k]");if(a){e.preventDefault();selectVal(a.dataset.k);const k=$("#vK");k&&k.scrollIntoView({behavior:"smooth",block:"start"})}});
 const _dvCov=drawVal;drawVal=function(full){_dvCov(full);try{drawCov()}catch(e){console.error(e)}};
+
+/* Ranking por upside implicito (rioplatense, mobile-first): todas las empresas de
+   data/valuation_summary.json ordenables por upside triangulado o de caso base.
+   El upside se recalcula con el precio mas fresco disponible (market/prices si es
+   posterior al de valuation_summary y en USD; listados locales BRL/KRW siempre con
+   el precio de valuacion para no mezclar monedas). Click abre el workbench. */
+const vRankSt={sort:"tri",dir:"desc",sec:"All",ctry:"Todos"};
+let vRankBuilt=false;
+const vRankShortModel=m=>m==="residual income (bank)"?"RI banco":m==="residual income (regulated utility)"?"RI utility":m==="DCF (FCFF)"?"DCF":(m||"—");
+const vRankMoat=t=>/moat/i.test((V.A?.companies?.[t]?.displayName)||(S.vsum?.companies?.[t]?.name)||"");
+const vRankRegion=t=>(S.peers?.regions||{})[t]||null;
+function vRankPrice(t){
+  const vs=S.vsum.companies[t];
+  let price=vs.price,date=vs.priceDate,src="val";
+  if(!vs.currencyLocal){ // USD: market/prices son comparables; si traen fecha posterior, usarlos
+    const mc=(S.m?.companies||[]).find(c=>c.ticker===t);
+    if(mc&&mc.price>0&&(S.m.asOf||"")>date){price=mc.price;date=S.m.asOf;src="mkt"}
+    const pr=S.p?.[t];
+    if(pr?.d?.length){const ld=pr.d[pr.d.length-1],lp=pr.c[pr.c.length-1];if(ld>date&&lp>0){price=lp;date=ld;src="mkt"}}
+  }
+  return{price,date,src};
+}
+function vRankRows(){
+  return (S.vsum?.tickers||[]).map(t=>{
+    const vs=S.vsum.companies[t],{price,date,src}=vRankPrice(t);
+    return{t,name:(vs.name||"").split("·")[0].trim(),group:vs.group||"",sector:vs.sector||"",
+      price,priceDate:date,priceSrc:src,tri:vs.triangulated,base:vs.base,
+      upTri:price>0?vs.triangulated/price-1:null,upBase:price>0?vs.base/price-1:null,
+      model:vRankShortModel(vs.model),moat:vRankMoat(t),region:vRankRegion(t)};
+  });
+}
+function vRankInit(){
+  const box=$("#vRankBox");if(!box||vRankBuilt)return;vRankBuilt=true;
+  const rows=vRankRows(),groups=[...new Set(rows.map(r=>r.group).filter(Boolean))].sort();
+  $("#vRankSec").innerHTML=`<option value="All">Todos los sectores (${rows.length})</option>`+groups.map(g=>{const n=rows.filter(r=>r.group===g).length;return`<option value="${vEsc(g)}">${vEsc(g)} (${n})</option>`}).join("");
+  const regs=[...new Set(rows.map(r=>r.region).filter(Boolean))];
+  const order=["USA","Argentina","Brasil","China","Corea","Europa","Otros"];
+  regs.sort((a,b)=>order.indexOf(a)-order.indexOf(b));
+  const rc=$("#vRankCtry");
+  if(regs.length){rc.innerHTML=`<option value="Todos">Todos los países (${rows.length})</option>`+regs.map(r=>{const n=rows.filter(x=>x.region===r).length;return`<option value="${vEsc(r)}">${vEsc(r)} (${n})</option>`}).join("");rc.style.display=""}
+  else rc.style.display="none";
+  $("#vRankSort").value=vRankSt.sort;
+  $("#vRankSort").onchange=e=>{vRankSt.sort=e.target.value;vRankRender()};
+  $$("#vRankDir button").forEach(b=>b.onclick=()=>{$$("#vRankDir button").forEach(x=>x.classList.remove("on"));b.classList.add("on");vRankSt.dir=b.dataset.k;vRankRender()});
+  $("#vRankSec").onchange=e=>{vRankSt.sec=e.target.value;vRankRender()};
+  rc.onchange=e=>{vRankSt.ctry=e.target.value;vRankRender()};
+}
+function vRankRender(){
+  const list=$("#vRankList");if(!list)return;
+  if(!vRankBuilt)vRankInit();
+  if(!S.vsum?.tickers?.length){list.innerHTML='<p class="muted">No se pudo cargar data/valuation_summary.json.</p>';return}
+  let rows=vRankRows();
+  if(vRankSt.sec!=="All")rows=rows.filter(r=>r.group===vRankSt.sec);
+  if(vRankSt.ctry!=="Todos")rows=rows.filter(r=>r.region===vRankSt.ctry);
+  const k=vRankSt.sort==="base"?"upBase":"upTri",d=vRankSt.dir==="asc"?1:-1;
+  rows.sort((a,b)=>((a[k]??-1e9)-(b[k]??-1e9))*d||a.t.localeCompare(b.t));
+  const upFmt=v=>v==null?"—":`<span class="${v>=0?"up":"dn"}">${v>=0?"+":""}${(v*100).toFixed(1)}%</span>`;
+  list.innerHTML=rows.length?rows.map(r=>`<a href="#valuation/${encodeURIComponent(r.t)}" data-k="${vEsc(r.t)}" class="vrank-i ${r.t===V.tk?"cur":""}">`
+    +`<span class="vrank-top"><span class="tkr">${vEsc(r.t)}</span><span class="vrank-nm">${vEsc(r.name)}</span><b class="vrank-up">${upFmt(k==="upBase"?r.upBase:r.upTri)}</b></span>`
+    +`<span class="vrank-mid"><span class="vrank-g" title="${vEsc(r.sector)}">${vEsc(r.group)}</span>`
+    +`<span class="vrank-b">${vEsc(r.model)}</span>${r.moat?'<span class="vrank-moat" title="Morningstar wide-moat (nov-2026)">moat</span>':""}${r.region?`<span class="vrank-b">${vEsc(r.region)}</span>`:""}</span>`
+    +`<span class="vrank-bot"><span>Precio ${money(r.price)} <span class="muted">(${vEsc(r.priceDate)}${r.priceSrc==="mkt"?" · mercado":""})</span></span>`
+    +`<span>Triangulado <b>${money(r.tri)}</b> <span class="muted">(${upFmt(r.upTri)})</span> · Base ${money(r.base)} <span class="muted">(${upFmt(r.upBase)})</span></span></span></a>`).join("")
+    :'<p class="muted">Ninguna empresa matchea esos filtros.</p>';
+  const sortL=vRankSt.sort==="base"?"upside caso base":"upside triangulado",dirL=vRankSt.dir==="asc"?"menor primero":"mayor primero";
+  $("#vRankSub").textContent=`${rows.length} empresa${rows.length===1?"":"s"} · ordenadas por ${sortL}, ${dirL} · tocá una para abrir su análisis`;
+  $("#vRankNote").textContent="Upsides recalculados con el precio más fresco disponible (mercado si trae fecha posterior al de valuación; listados locales BRL/KRW siempre con el de valuación para no mezclar monedas). Precio de mercado marcado con “· mercado”. Moat = Morningstar wide-moat (nov-2026).";
+}
+document.addEventListener("click",e=>{const a=e.target.closest("#vRankList a[data-k]");if(a){e.preventDefault();selectVal(a.dataset.k);const k=$("#vK");k&&k.scrollIntoView({behavior:"smooth",block:"start"})}});
+const _dvRank=drawVal;drawVal=function(full){_dvRank(full);if(full){try{vRankRender()}catch(e){console.error(e)}};};

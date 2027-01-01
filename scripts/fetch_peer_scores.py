@@ -54,6 +54,37 @@ BASE_FIELDS = {
     "ROE": "returnOnEquity",
 }
 
+# Paises (yfinance info['country']) -> region del filtro "Por pais" del tab Comparativo.
+# Comparar China vs USA no es manzanas con manzanas: al elegir una region, el front
+# recalcula el indice SOLO entre pares de esa region (misma metodologia y pesos).
+# "Otros" = todo lo demas (Canada, Mexico, Uruguay, Taiwan, Japon, etc.) + sin dato
+# (ETFs como SMH/GLD, tickers muertos como WBA/ADGO). Casos a saber (domicilio Yahoo):
+# MELI = Uruguay -> Otros, PDD = Irlanda -> Europa, VIST = Mexico -> Otros,
+# GLOB = Luxemburgo -> Europa, TSM = Taiwan -> Otros.
+EUROPE_COUNTRIES = {
+    "United Kingdom", "Ireland", "Netherlands", "Germany", "Denmark", "Switzerland",
+    "Norway", "Luxembourg", "France", "Spain", "Italy", "Sweden", "Finland",
+    "Belgium", "Austria", "Portugal", "Poland", "Greece", "Czech Republic",
+    "Czechia", "Hungary", "Romania",
+}
+REGION_ORDER = ["USA", "Argentina", "Brasil", "China", "Corea", "Europa", "Otros"]
+
+
+def to_region(country):
+    if country == "United States":
+        return "USA"
+    if country == "Argentina":
+        return "Argentina"
+    if country == "Brazil":
+        return "Brasil"
+    if country == "China":
+        return "China"
+    if country == "South Korea":
+        return "Corea"
+    if country in EUROPE_COUNTRIES:
+        return "Europa"
+    return "Otros"
+
 # ---------------- helpers numericos (port del notebook) ----------------
 import numpy as np  # noqa: E402
 import pandas as pd  # noqa: E402
@@ -383,12 +414,14 @@ def fetch_one(ticker, rf, tries=3, yahoo_alias=None):
             row["ROEvar"] = clean(roe_quarterly_std(qfin, qbal))
             nm = (info or {}).get("longName") or (info or {}).get("shortName") or (info or {}).get("name")
             row["name"] = nm if isinstance(nm, str) and nm.strip() else None
+            ctry = (info or {}).get("country")
+            row["country"] = ctry if isinstance(ctry, str) and ctry.strip() else None
             row["error"] = None
             return row
         except Exception as e:  # pragma: no cover - reintentos de red
             last_err = f"{type(e).__name__}: {e}"
             time.sleep(2 * (attempt + 1) + random.random())
-    row = {"ticker": ticker, "yahoo_ticker": None, "name": None, "error": last_err,
+    row = {"ticker": ticker, "yahoo_ticker": None, "name": None, "error": last_err, "country": None,
            "WACC": None, "ROIC": None, "ROEvar": None, "wacc_note": None, "roic_note": None}
     for nombre in BASE_FIELDS:
         row[nombre] = None
@@ -448,9 +481,13 @@ def score_group(rows):
     for i in order:
         r = df.loc[i]
         miss = [c for c in list(WEIGHTS) if (raw_ratio.isna().loc[i] if c == "Roic/WACC" else pd.isna(r[c]))]
+        ctry = r.get("country")
+        ctry = None if ctry is None or (isinstance(ctry, float) and pd.isna(ctry)) else str(ctry)
         entry = {
             "ticker": r["ticker"],
             "name": None if pd.isna(r.get("name")) else r.get("name"),
+            "country": ctry,
+            "region": to_region(ctry),
             "composite": clean(comp.loc[i]) if not no_data.loc[i] else None,
             "rank": rank_of.get(i),
             "unranked": bool(no_data.loc[i]),
@@ -464,12 +501,20 @@ def score_group(rows):
             "notes": "; ".join(x for x in [r.get("wacc_note"), r.get("roic_note"), r.get("error")] if isinstance(x, str) and x) or None,
         }
         out.append(entry)
+    by_region = {}
+    for e in out:
+        rg = e["region"]
+        d = by_region.setdefault(rg, {"n": 0, "ranked": 0})
+        d["n"] += 1
+        if not e["unranked"]:
+            d["ranked"] += 1
     stats = {
         "n": len(out),
         "ranked": len(ranked),
         "unranked": len(out) - len(ranked),
         "roic_wacc_cap_p95": clean(p95),
         "group_means": {c: clean(vals[c].mean()) for c in WEIGHTS},
+        "byRegion": by_region,
     }
     return out, stats
 
@@ -539,7 +584,7 @@ def main():
             try:
                 rows[t] = fut.result()
             except Exception as e:  # pragma: no cover
-                rows[t] = {"ticker": t, "error": f"{type(e).__name__}: {e}", "name": None,
+                rows[t] = {"ticker": t, "error": f"{type(e).__name__}: {e}", "name": None, "country": None,
                            "WACC": None, "ROIC": None, "ROEvar": None,
                            **{k: None for k in BASE_FIELDS}}
             done += 1
@@ -573,6 +618,8 @@ def main():
         gs = [gid for gid, g in cfg["groups"].items() if t in members(g)]
         companies[t] = {"groups": gs, "primary": gs[0] if gs else None, "dashboard": False}
 
+    countries = {t: rows[t].get("country") for t in sorted(rows)}
+    regions = {t: to_region(rows[t].get("country")) for t in sorted(rows)}
     now = dt.datetime.now(dt.timezone.utc)
     payload = {
         "generatedAt": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -590,8 +637,21 @@ def main():
                 "ROE": "info.returnOnEquity", "ROEvar": "desvio std del ROE trimestral (8 trim.)",
                 "Roic/WACC": "ROIC (NOPAT/capital invertido prom.) / WACC (CAPM, MRP 5.5%, RF ^TNX)",
             },
+            "countryField": "info.country (yfinance) por ticker; region = agrupacion para el filtro 'Por pais'.",
+            "regions": REGION_ORDER,
+            "regionMapping": {
+                "USA": ["United States"],
+                "Argentina": ["Argentina"],
+                "Brasil": ["Brazil"],
+                "China": ["China"],
+                "Corea": ["South Korea"],
+                "Europa": sorted(EUROPE_COUNTRIES),
+                "Otros": "todo lo demas (Canada, Mexico, Uruguay, Taiwan, Japon, etc.) + sin dato (ETFs, tickers muertos)",
+            },
         },
         "riskFree": rf,
+        "countries": countries,
+        "regions": regions,
         "groups": out_groups,
         "companies": companies,
     }

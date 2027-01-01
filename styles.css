@@ -108,6 +108,21 @@ table.mx .cheap{color:var(--up)}table.mx .rich{color:var(--dn)}table.mx .def{dis
 #vInd{width:100%;height:44px;padding:0 34px 0 12px;border-radius:12px;border:1px solid var(--bd);background:var(--bg2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0l5 6 5-6z' fill='%238da2c8'/%3E%3C/svg%3E") no-repeat right 12px center;color:var(--tx);font:600 13px Inter;appearance:none;cursor:pointer}
 #vInd:focus{outline:2px solid var(--ac);outline-offset:1px}
 @media (max-width:720px){.vpick-row{max-width:none;width:100%}.vind,.vpick{flex:1 1 100%;min-width:0;max-width:none}}
+/* Ranking por upside (valuation): lista de cards, mobile-first */
+.vrank-list{display:grid;grid-template-columns:1fr 1fr;gap:8px;max-height:560px;overflow:auto;padding-right:2px}
+.vrank-i{display:flex;flex-direction:column;gap:4px;padding:10px 12px;border:1px solid var(--bd);border-radius:12px;background:var(--bg2);color:var(--tx);text-decoration:none;font-size:13px;min-width:0}
+.vrank-i:hover{border-color:var(--ac)}.vrank-i.cur{border-color:var(--ac);background:color-mix(in srgb,var(--ac) 14%,var(--bg2))}
+.vrank-top{display:flex;align-items:baseline;gap:8px}.vrank-top .tkr{font-weight:700;color:var(--ac);white-space:nowrap}
+.vrank-nm{flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--tx)}
+.vrank-up{font-variant-numeric:tabular-nums;white-space:nowrap}
+.vrank-mid{display:flex;gap:6px;align-items:center;flex-wrap:wrap;font-size:11.5px}
+.vrank-g{color:var(--mu);overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+.vrank-b{font-size:10px;padding:1px 7px;border-radius:20px;border:1px solid var(--bd);color:var(--mu);white-space:nowrap}
+.vrank-moat{font-size:10px;font-weight:700;padding:1px 7px;border-radius:20px;background:#f59e0b22;color:#f59e0b;white-space:nowrap}
+.vrank-bot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px;font-variant-numeric:tabular-nums}
+@media (max-width:1000px){.vrank-list{grid-template-columns:1fr}.vrank-bot{flex-direction:column;gap:2px}}
+#vRankSort,#vRankSec,#vRankCtry{max-width:220px}
+@media(max-width:720px){#vRankSort,#vRankSec,#vRankCtry{max-width:none;width:100%}}
 /* Tesis / Decisión */
 .tesis-steps{display:flex;gap:8px;list-style:none;padding:0;margin:0 0 14px;flex-wrap:wrap}
 .tesis-steps li{flex:1 1 180px;border:1px solid var(--bd);border-radius:12px;padding:10px 12px;background:var(--card);font:600 13px Inter}
@@ -151,5 +166,8 @@ table.mx .cheap{color:var(--up)}table.mx .rich{color:var(--dn)}table.mx .def{dis
 .peer-mh{display:flex;justify-content:space-between;gap:8px;font-size:13px}
 .peer-mf{display:flex;justify-content:space-between;gap:8px}
 #peerTbl tr.hi td{background:#5b8cff1f}
-#peerCo{max-width:300px}#peerSec{max-width:320px}
-@media(max-width:720px){.peer-row{grid-template-columns:44px minmax(0,1fr) 58px;grid-auto-rows:auto}.peer-bar{display:none}.peer-miss{display:none}#peerCo,#peerSec{max-width:none;width:100%}}
+#peerCo{max-width:300px}#peerSec{max-width:320px}#peerCtry{max-width:210px}
+.peer-warn{margin:0 0 10px;padding:10px 14px;border-radius:10px;border:1px solid color-mix(in srgb,#f59e0b 55%,transparent);background:color-mix(in srgb,#f59e0b 12%,transparent);font-size:13px;line-height:1.5}
+.peer-warn b{color:#f59e0b}
+.peer-reg{font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:20px;border:1px solid var(--bd);color:var(--mu);white-space:nowrap}
+@media(max-width:720px){.peer-row{grid-template-columns:44px minmax(0,1fr) 58px;grid-auto-rows:auto}.peer-bar{display:none}.peer-miss{display:none}.peer-reg{display:none}#peerCo,#peerSec,#peerCtry{max-width:none;width:100%}}

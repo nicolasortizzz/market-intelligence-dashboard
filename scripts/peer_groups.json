@@ -93,9 +93,17 @@
       "name": "Salud, farma y biotech",
       "notebook": "salud_farmaceutica_biotech.ipynb",
       "tickers": ["UNH", "PFE", "ABBV", "ABT", "AMGN", "GILD", "LLY", "BMY", "MRK", "AZN", "GSK", "CVS", "MOH", "DHR", "IBB"],
-      "added_dashboard": ["JNJ", "TMO", "NVO"],
+      "added_dashboard": ["JNJ", "TMO", "NVO", "NTRA"],
       "added_peers": [],
-      "notes": "JNJ: farma diversificada + medtech. TMO: herramientas de life sciences junto a DHR. NVO: GLP-1 junto a LLY."
+      "notes": "JNJ: farma diversificada + medtech. TMO: herramientas de life sciences junto a DHR. NVO: GLP-1 junto a LLY. NTRA: diagnostica/genomica (grupo primario: diagnostico_genomica)."
+    },
+    "diagnostico_genomica": {
+      "name": "Diagnóstico y genómica",
+      "notebook": null,
+      "tickers": ["NTRA"],
+      "added_dashboard": [],
+      "added_peers": ["GH", "MYGN", "VCYT", "ILMN", "QGEN", "TXG"],
+      "notes": "Grupo NUEVO (sin notebook): NTRA (Panorama NIPT, Signatera MRD, Prospera) no encajaba en farma tradicional. GH (liquid biopsy/MRD directa via Guardant Reveal), MYGN (genetica hereditaria), VCYT (diagnostico genomico), ILMN (plataforma de secuenciacion y proveedora), QGEN (sample/assays) y TXG (single-cell/spatial) como comps directas. EXAS (Exact Sciences) esta deslistada en Yahoo (404) y no se puede fetchear; LH/DGX (labs de referencia) solo entran como comps de valuacion (multiplos rentables)."
     },
     "semiconductores": {
       "name": "Semiconductores",
@@ -135,7 +143,8 @@
     "VIST": "energia",
     "PRIO3.SA": "energia",
     "GGAL": "finanzas_bancos_pagos",
-    "VST": "utilities_energia_electrica"
+    "VST": "utilities_energia_electrica",
+    "NTRA": "diagnostico_genomica"
   },
   "yahoo_aliases": {
     "FI": "FISV"

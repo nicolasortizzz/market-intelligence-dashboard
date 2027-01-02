@@ -103,8 +103,9 @@ TARGETS = {"META": ["GOOGL", "SNAP", "PINS", "AMZN", "MSFT"],
            "IBKR": ["SCHW", "RJF", "LPLA", "AMP", "HOOD"],
            "BA": ["RTX", "LMT", "NOC", "GD", "HON"],
            "NVO": ["LLY", "NVS", "AZN", "JNJ", "PFE", "AMGN"],
-           "SONY": ["DIS", "NFLX", "MSFT", "TCEHY", "6758.T"]
-}
+           "SONY": ["DIS", "NFLX", "MSFT", "TCEHY", "6758.T"],
+           # batch 6: cell-free DNA / genetic testing diagnostics (EXAS delisted in Yahoo, 404: not usable as a peer)
+           "NTRA": ["GH", "MYGN", "VCYT", "ILMN", "QGEN", "LH", "DGX"]}
 # Local-currency listings (Samsung: KRX common in KRW). Price, market cap, 52w range and targets are converted to USD at the
 # official rate (fx.KRWUSD: ECB reference rates, KRW/EUR divided by USD/EUR, same fixing date); KRW originals are kept as *Local.
 LOCAL_LISTING = {"005930.KS": {"ccy": "KRW", "related": {"005935.KS": "Preferred shares (KRX)", "SMSN.IL": "GDR, London (1 GDR = 25 common shares)"}},
@@ -132,7 +133,7 @@ FILING_OVERRIDE = {"SPCX": {"period": "2026-09-30", "accn": "0001628280-26-06648
     "ebitdaTTM": 10183e6,         # GAAP EBIT TTM -668 (705 + Q4-2025 -1,373) + D&A TTM 10,851 (8,934 + 6,701 - 4,784)
     "netIncomeTTM": -2760e6,      # 9M-2026 -413 + Q4-2025 -2,347 (FY2025 -4,937 - 9M-2025 -2,590)
     "equity": 176768e6}}          # ticker -> local shares per ADR (GGAL: 1 ADS = 10 Class B shares)
-ROWS = {"income": ["Total Revenue", "Gross Profit", "Operating Income", "EBIT", "EBITDA", "Normalized EBITDA",
+ROWS = {"income": ["Total Revenue", "Operating Revenue", "Gross Profit", "Operating Income", "EBIT", "EBITDA", "Normalized EBITDA",
                    "Reconciled Depreciation", "Net Income", "Diluted EPS", "Diluted Average Shares", "Tax Rate For Calcs",
                    "Research And Development", "Interest Expense"],
         "cashflow": ["Operating Cash Flow", "Capital Expenditure", "Free Cash Flow", "Stock Based Compensation",
@@ -487,6 +488,7 @@ def main():
     now = dt.datetime.now(dt.timezone.utc).isoformat(timespec="seconds")
     m = requests.get("https://www.sec.gov/files/company_tickers.json", headers=UA, timeout=30).json()
     cik = {v["ticker"]: str(v["cik_str"]).zfill(10) for v in m.values()}
+    cik.update({"BEP": "0001533232"})   # SEC reassigned "BEP" to the empty 0002154631 vehicle (Dec-2026); the LP's XBRL history is 0001533232
     cny = f(yf.Ticker("CNY=X").history(period="5d")["Close"].iloc[-1])  # CNY per USD
     path = os.path.join(OUT, "valuation.json")
     res = json.load(open(path)) if only and os.path.exists(path) else {"companies": {}}
@@ -555,7 +557,7 @@ def main():
              "revenueGrowth": i.get("revenueGrowth"), "earningsGrowth": i.get("earningsGrowth"),
              "income": stmt(k.income_stmt, ROWS["income"]), "cashflow": stmt(k.cashflow, ROWS["cashflow"]),
              "balance": stmt(k.balance_sheet, ROWS["balance"]),
-             "qIncome": stmt(k.quarterly_income_stmt, ["Total Revenue", "Operating Income", "Net Income"]),
+             "qIncome": stmt(k.quarterly_income_stmt, ["Total Revenue", "Operating Revenue", "Operating Income", "Net Income"]),
              "revenueEstimate": est(k.revenue_estimate), "earningsEstimate": est(k.earnings_estimate),
              "growthEstimates": est(k.growth_estimates) if hasattr(k, "growth_estimates") else {},
              "sec": sec_facts(cik, t), "peers": [], "self": multiples(t)}
@@ -564,6 +566,10 @@ def main():
             except Exception as ex: print("peer fail", p, ex)
             time.sleep(0.2)
         if t in UNIT_DIV and d.get("marketCap"): d["marketCap"] /= UNIT_DIV[t]; d["sharesPerUnit"] = UNIT_DIV[t]
+        for sec in ("income", "qIncome"):   # NTRA: Yahoo labels revenue "Operating Revenue" (no "Total Revenue" row); store it under both names
+            if "Total Revenue" not in d[sec] and "Operating Revenue" in d[sec]:
+                d[sec]["Total Revenue"] = d[sec]["Operating Revenue"]
+                d["revenueRowNote"] = "Yahoo labels revenue 'Operating Revenue' for this ticker (no 'Total Revenue' row); stored under both names."
         if t in USD_STMT: usd_stmt_fix(d, k)
         if t in BANKS: bank_block(d, k, BANKS[t])
         if t in USD_BANKS: usd_bank_block(d, k, USD_BANKS[t])

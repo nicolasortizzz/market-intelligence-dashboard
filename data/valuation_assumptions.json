@@ -12049,6 +12049,129 @@
     "valuation": null,
     "rationale": "Quality: one of Brazil's largest private banks with a large insurance arm, but ROE (~13% TTM) trails Itaú's. Growth: modest, tied to the turnaround and Selic path. Risk: Brazil macro, BRL and credit cycle. Valuation from the residual-income model."
    }
+  },
+  "NTRA": {
+   "displayName": "Natera",
+   "group": "Diagnostics & genomics",
+   "groupPeersFromComps": true,
+   "sector": "Cell-free DNA diagnostics (Panorama NIPT, Signatera MRD oncology, Prospera transplant)",
+   "betaAdj": "blume",
+   "betaNote": "Blume-adjusted Yahoo 5Y beta (1.585 → ~1.39).",
+   "crp": 0,
+   "kdSpread": 0.02,
+   "tax": 0.21,
+   "ebit1": -0.09,
+   "growthNote": "Natera (cell-free DNA diagnostics: Panorama NIPT, Signatera MRD oncology, Prospera transplant). Reports in USD (US GAAP); Yahoo labels revenue 'Operating Revenue'. Year 1/2 = consensus FY2026/FY2027 revenue ($3,021M / $3,683M, +31.0%/+21.9% on FY2025 $2,306M). FY2025 GAAP operating margin -13.4%, TTM -9.0% (Q3-2026 -8.6%); year-1 set at -9%. Gross margin ~65%; SBC ~$354M (~15% of sales) treated as a cost. FCF-positive since FY2024 ($59M; FY2025 $76M). D&A ~1.9% of sales; capex ~6.0%. Net cash (~$858M at Q3-2026). BYMA CEDEAR 51:1. Tax 21% with no NOL benefit modeled (conservative; accumulated deficit ~$2.8B). Kd spread 2pp (unrated; debt weight <1%, immaterial). RONIC 18% (asset-light, high incremental margins). No moat tag (not in the Nov-2026 wide-moat batch).",
+   "daPct0": 0.0189,
+   "daPctT": 0.03,
+   "capexPct1": 0.0604,
+   "capexPctT": 0.05,
+   "nwcPct": 0.03,
+   "terminalG": 0.03,
+   "ronic": 0.18,
+   "shareChange": 0.02,
+   "precedentEvSales": [
+    4,
+    8
+   ],
+   "controlPremium": [
+    0.25,
+    0.45
+   ],
+   "precedentNote": "Growth-diagnostics takeouts are priced on EV/Sales while targets are pre-profit (estimates): Illumina-GRAIL 2021 (~$7.1B, pre-profit liquid biopsy, top of range), Exact Sciences-style growth-Dx deals mid-range; Quest/Labcorp tuck-ins at 1-3x sales are the mature floor.",
+   "compsNote": "Comps: GH, MYGN, VCYT (Dx/genomics growth), ILMN, QGEN (sequencing/sample platforms), LH, DGX (reference labs at scale). TTM, Yahoo. NTRA's TTM EBITDA (-$176M) and net income are negative, so only EV/Sales feeds the comps value; EV/EBITDA and P/E medians are shown for context. EXAS (Exact Sciences) is delisted in Yahoo (404) and can't be used.",
+   "scenarios": [
+    {
+     "id": "bear",
+     "name": "Bear",
+     "p": 0.22,
+     "growthAdj": 0,
+     "g2": 0.15,
+     "midGrowth": 0.08,
+     "ebitT": 0.12,
+     "desc": "Reimbursement pressure (MolDX/CMS) and MRD competition slow growth; margins stall at mature-lab low-teens."
+    },
+    {
+     "id": "base",
+     "name": "Base",
+     "p": 0.4,
+     "growthAdj": 0,
+     "midGrowth": 0.15,
+     "ebitT": 0.22,
+     "desc": "Consensus FY2026-27, then ~15% as Signatera/Prospera scale; gross ~70% with SG&A/R&D leverage lifts EBIT to 22%."
+    },
+    {
+     "id": "bull",
+     "name": "Bull",
+     "p": 0.18,
+     "growthAdj": 0,
+     "g2": 0.26,
+     "midGrowth": 0.22,
+     "ebitT": 0.3,
+     "desc": "MRD becomes standard-of-care in adjuvant therapy; share gains and mix lift growth and margins above base."
+    },
+    {
+     "id": "payTail",
+     "name": "Tail: reimbursement shock",
+     "p": 0.08,
+     "growthAdj": 0,
+     "g2": 0.05,
+     "midGrowth": 0.04,
+     "ebitT": 0.06,
+     "desc": "PAMA-style CMS/MolDX price cuts collapse NIPT/MRD ASPs; volumes grow but revenue stalls near single digits."
+    },
+    {
+     "id": "ipTail",
+     "name": "Tail: competitive/IP shock",
+     "p": 0.07,
+     "growthAdj": 0,
+     "g2": 0.1,
+     "midGrowth": 0.06,
+     "ebitT": 0.1,
+     "oneOff": -500000000,
+     "desc": "Guardant/Exact take MRD share or an adverse patent verdict (~$500M illustrative one-off) dents the franchise."
+    },
+    {
+     "id": "mrdTail",
+     "name": "Tail: MRD standard-of-care upside",
+     "p": 0.05,
+     "growthAdj": 0,
+     "g2": 0.3,
+     "midGrowth": 0.28,
+     "ebitT": 0.34,
+     "desc": "Broad Medicare coverage and adjuvant indications make Signatera ubiquitous; growth and margins compound longer."
+    }
+   ],
+   "catalysts": [
+    {
+     "date": "~2027-02",
+     "q": "Q4/FY",
+     "event": "Q4/FY2026 results; Signatera volume + ASP and path to GAAP breakeven",
+     "impact": "High",
+     "dir": "±"
+    },
+    {
+     "date": "2027",
+     "q": "Ongoing",
+     "event": "MolDX/CMS coverage and pricing decisions for MRD (Signatera) and NIPT",
+     "impact": "High",
+     "dir": "±"
+    },
+    {
+     "date": "2027 H1",
+     "q": "H1",
+     "event": "ASCO/GI readouts; Prospera transplant share gains",
+     "impact": "Medium",
+     "dir": "+"
+    }
+   ],
+   "score": {
+    "quality": 7,
+    "growth": 9,
+    "risk": 4,
+    "valuation": null,
+    "rationale": "Quality: NIPT leader (Panorama) + MRD leader (Signatera) with ~65% gross margins and FCF-positive since FY2024, but GAAP-negative with heavy SBC (~15% of sales). Growth: +31%/+22% consensus, ~43% 5y revenue CAGR. Risk: high beta (~1.6), reimbursement concentration (MolDX/CMS), MRD competition. Valuation from the model."
+   }
   }
  }
 }

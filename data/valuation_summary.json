@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:52:59Z",
+ "generatedAt": "2027-01-02T02:03:41Z",
  "source": "market-intelligence-dashboard valuation engine (valuation.js valSummary, model defaults)",
  "dashboard": "https://nicolasortizzz.github.io/market-intelligence-dashboard/#valuation",
  "fx": {
@@ -126,7 +126,8 @@
   "BA",
   "NVO",
   "SONY",
-  "BBD"
+  "BBD",
+  "NTRA"
  ],
  "companies": {
   "META": {
@@ -20041,6 +20042,202 @@
      "med": 1.8920518712548728,
      "mean": 1.7613678513280562,
      "n": 5
+    }
+   }
+  },
+  "NTRA": {
+   "ticker": "NTRA",
+   "name": "Natera",
+   "sector": "Cell-free DNA diagnostics (Panorama NIPT, Signatera MRD oncology, Prospera transplant)",
+   "model": "DCF (FCFF)",
+   "preRevenue": false,
+   "price": 307.75,
+   "priceDate": "2026-12-31",
+   "priceLocal": null,
+   "currencyLocal": null,
+   "reportingCurrency": "USD",
+   "fx": null,
+   "base": 66.44,
+   "probWeighted": 65.33,
+   "comps": 86.7,
+   "compsCycleAdjusted": false,
+   "triangulated": 73.88,
+   "upside": -0.7599335707293841,
+   "wacc": 0.11243238717828623,
+   "costOfEquity": null,
+   "terminalG": 0.03,
+   "monteCarlo": {
+    "n": 4000,
+    "p10": 14.86,
+    "p50": 61.79,
+    "p90": 136.84,
+    "pAbovePrice": 0
+   },
+   "scenarios": [
+    {
+     "id": "bear",
+     "name": "Bear",
+     "p": 0.22,
+     "value": 25.58
+    },
+    {
+     "id": "base",
+     "name": "Base",
+     "p": 0.4,
+     "value": 66.44
+    },
+    {
+     "id": "bull",
+     "name": "Bull",
+     "p": 0.18,
+     "value": 123.31
+    },
+    {
+     "id": "payTail",
+     "name": "Tail: reimbursement shock",
+     "p": 0.08,
+     "value": 10.06
+    },
+    {
+     "id": "ipTail",
+     "name": "Tail: competitive/IP shock",
+     "p": 0.07,
+     "value": 15.74
+    },
+    {
+     "id": "mrdTail",
+     "name": "Tail: MRD standard-of-care upside",
+     "p": 0.05,
+     "value": 180.5
+    }
+   ],
+   "reverse": {
+    "impliedGrowth5y": 0.4905159980058671,
+    "impliedMargin": null,
+    "baseMargin": 0.22
+   },
+   "revenueCagr": {
+    "value": 0.4260660951037234,
+    "currency": "USD",
+    "usd": null,
+    "start": "FY2020",
+    "end": "FY2025",
+    "periods": 5
+   },
+   "waccHistory": [
+    {
+     "year": 2021,
+     "date": "2021-12-31",
+     "value": 0.059737469603940475
+    },
+    {
+     "year": 2022,
+     "date": "2022-12-30",
+     "value": 0.10290356531110122
+    },
+    {
+     "year": 2023,
+     "date": "2023-12-29",
+     "value": 0.08955164459912218
+    },
+    {
+     "year": 2024,
+     "date": "2024-12-31",
+     "value": 0.10714118488812514
+    },
+    {
+     "year": 2025,
+     "date": "2025-12-31",
+     "value": 0.10096214801508507
+    },
+    {
+     "year": "current",
+     "date": "2026-12-31",
+     "value": 0.1150792651379683
+    }
+   ],
+   "waccHistoryMetric": "WACC",
+   "score": {
+    "quality": 7,
+    "growth": 9,
+    "risk": 4,
+    "valuation": 1,
+    "total": 5.25
+   },
+   "analyst": {
+    "rec": "strong_buy",
+    "n": 23,
+    "targetMean": 397.56522
+   },
+   "group": "Diagnostics & genomics",
+   "priceDeck": null,
+   "multiples": {
+    "ticker": "NTRA",
+    "group": "Diagnostics & genomics",
+    "bank": false,
+    "marketCap": 44625141760,
+    "ev": 43766790752,
+    "evEbitda": null,
+    "pe": null,
+    "fpe": null,
+    "pfcf": 586.3011806130359,
+    "fcfY": 0.0017056080271822087,
+    "divY": 0,
+    "ndE": null,
+    "pb": 23.869354018436443
+   },
+   "groupMultiples": {
+    "members": [
+     "NTRA"
+    ],
+    "extraPeers": [
+     "GH",
+     "MYGN",
+     "VCYT",
+     "ILMN",
+     "QGEN",
+     "LH",
+     "DGX"
+    ],
+    "evEbitda": {
+     "med": 16.009655871716138,
+     "mean": 19.73392067562849,
+     "n": 5
+    },
+    "pe": {
+     "med": 26.754682126488582,
+     "mean": 28.7594369074797,
+     "n": 5
+    },
+    "fpe": {
+     "med": 21.291367,
+     "mean": 23.831687800000005,
+     "n": 5
+    },
+    "pfcf": {
+     "med": null,
+     "mean": null,
+     "n": 0
+    },
+    "fcfY": {
+     "med": 0.0017056080271822087,
+     "mean": 0.0017056080271822087,
+     "n": 1
+    },
+    "divY": {
+     "med": 0,
+     "mean": 0,
+     "n": 1
+    },
+    "ndE": {
+     "med": null,
+     "mean": null,
+     "n": 0
+    },
+    "pb": {
+     "med": 3.498433653563598,
+     "mean": 7.030417786805791,
+     "n": 7
     }
    }
   }

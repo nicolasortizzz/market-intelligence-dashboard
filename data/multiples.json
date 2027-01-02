@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:52:59Z",
+ "generatedAt": "2027-01-02T02:03:41Z",
  "source": "valuation.js multiplesOf / mxGroup (model inputs, USD at official rates)",
  "definitions": {
   "evEbitda": "EV / TTM EBITDA (EV = market cap + net debt + minority interest)",
@@ -1829,6 +1829,24 @@
    "price": 2.5,
    "priceDate": "2026-12-04",
    "name": "Banco Bradesco"
+  },
+  "NTRA": {
+   "ticker": "NTRA",
+   "group": "Diagnostics & genomics",
+   "bank": false,
+   "marketCap": 44625141760,
+   "ev": 43766790752,
+   "evEbitda": null,
+   "pe": null,
+   "fpe": null,
+   "pfcf": 586.3011806130359,
+   "fcfY": 0.0017056080271822087,
+   "divY": 0,
+   "ndE": null,
+   "pb": 23.869354018436443,
+   "price": 307.75,
+   "priceDate": "2026-12-31",
+   "name": "Natera"
   }
  },
  "groups": {
@@ -3575,6 +3593,60 @@
     "med": 4.931832667137947,
     "mean": 7.3894771411571005,
     "n": 6
+   }
+  },
+  "Diagnostics & genomics": {
+   "members": [
+    "NTRA"
+   ],
+   "extraPeers": [
+    "GH",
+    "MYGN",
+    "VCYT",
+    "ILMN",
+    "QGEN",
+    "LH",
+    "DGX"
+   ],
+   "evEbitda": {
+    "med": 16.009655871716138,
+    "mean": 19.73392067562849,
+    "n": 5
+   },
+   "pe": {
+    "med": 26.754682126488582,
+    "mean": 28.7594369074797,
+    "n": 5
+   },
+   "fpe": {
+    "med": 21.291367,
+    "mean": 23.831687800000005,
+    "n": 5
+   },
+   "pfcf": {
+    "med": null,
+    "mean": null,
+    "n": 0
+   },
+   "fcfY": {
+    "med": 0.0017056080271822087,
+    "mean": 0.0017056080271822087,
+    "n": 1
+   },
+   "divY": {
+    "med": 0,
+    "mean": 0,
+    "n": 1
+   },
+   "ndE": {
+    "med": null,
+    "mean": null,
+    "n": 0
+   },
+   "pb": {
+    "med": 3.498433653563598,
+    "mean": 7.030417786805791,
+    "n": 7
    }
   }
  }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:47:21Z",
+ "generatedAt": "2027-01-02T01:57:51Z",
  "quotes": {
   "META": {
    "price": 625.7,
@@ -654,6 +654,12 @@
   "BBD": {
    "price": 2.5,
    "priceDate": "2026-12-04",
+   "field": "Close (unadjusted, last trading day)",
+   "source": "Yahoo Finance via yfinance"
+  },
+  "NTRA": {
+   "price": 307.75,
+   "priceDate": "2026-12-31",
    "field": "Close (unadjusted, last trading day)",
    "source": "Yahoo Finance via yfinance"
   }

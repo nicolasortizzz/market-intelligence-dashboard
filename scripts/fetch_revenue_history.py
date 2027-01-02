@@ -99,9 +99,13 @@ SEC = {"META": ("us-gaap", ["RevenueFromContractWithCustomerExcludingAssessedTax
        "IBKR": ("us-gaap", ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"], "USD"),
        "BA": ("us-gaap", ["Revenues", "RevenueFromContractWithCustomerExcludingAssessedTax"], "USD"),
        "NVO": ("ifrs-full", ["Revenue"], "DKK"),
-       "SONY": ("ifrs-full", ["Revenue"], "JPY")
+       "SONY": ("ifrs-full", ["Revenue"], "JPY"),
+       "NTRA": ("us-gaap", ["RevenueFromContractWithCustomerExcludingAssessedTax", "Revenues"], "USD"),
 }
 END = 2025  # common FY2020-FY2025 window for all names (MU has also completed FY2026; shown as "latest")
+# Ticker -> CIK pins where SEC company_tickers.json no longer points at the filer's history (Dec-2026: "BEP" was
+# reassigned to 0002154631 "Brookfield Renewable Partners Inc.", an empty vehicle; the LP's XBRL history is 0001533232).
+CIK_OVERRIDE = {"BEP": "0001533232"}
 GGAL = {"FY2020": {"netOperatingIncome": 182711e6, "loanLossProvisions": 34680e6, "fyEnd": "2020-12-31",
                    "source": "Grupo Galicia Form 20-F FY2020 (selected financial data, IFRS, Dec-2020 pesos)",
                    "url": "https://www.sec.gov/Archives/edgar/data/1114700/000119312521129010/d58474d20f.htm"},
@@ -251,6 +255,7 @@ def main():
     import warnings; warnings.filterwarnings("ignore")
     m = requests.get("https://www.sec.gov/files/company_tickers.json", headers=UA, timeout=30).json()
     cik = {v["ticker"]: str(v["cik_str"]).zfill(10) for v in m.values()}
+    cik.update(CIK_OVERRIDE)
     res = {"generatedAt": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "periods": 5, "companies": {}}
     for t, (ns, tags, unit) in SEC.items():
         s = sec_series(cik[t], ns, tags, unit); y0 = END - 5
@@ -335,6 +340,9 @@ def main():
             d["note"] = ("Constant currency (BRL, reporting currency; IFRS 20-F net revenue). Includes Argentina (Quilmes) under IAS 29 hyperinflation "
                          "accounting, which inflates nominal growth in some years.")
         if t == "DIS": d["note"] = "Disney fiscal years end on the Saturday nearest 30 September (FY2020 ended 2020-10-03)."
+        if t == "NTRA":
+            d["note"] = ("Almost entirely organic hypergrowth: Panorama NIPT share gains, Signatera MRD adoption (covered lives and ASP expansion) and "
+                         "Prospera transplant volumes; FY2020 ($391M) predates the Signatera commercial ramp. Yahoo labels NTRA revenue 'Operating Revenue'.")
         res["companies"][t] = d; print(t, d["start"], d["end"], unit, round(d["cagr5"] * 100, 2)); time.sleep(0.3)
     # GGAL
     ix = cpi(); g0, g1 = GGAL["FY2020"], GGAL["FY2025"]

@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-01T15:48:15Z",
- "asOf": "2027-01-01",
+ "generatedAt": "2027-01-02T02:04:07Z",
+ "asOf": "2027-01-02",
  "source": "Yahoo Finance via yfinance (info + estados anuales/trimestrales + ^TNX)",
  "methodology": {
   "model": "Indice compuesto calibrado de 8 metricas (nota objetivo_y_metodologia_del_modelo.ipynb)",
@@ -303,7 +303,14 @@
   "XEL": "United States",
   "XOM": "United States",
   "XPEV": "China",
-  "YPF": "Argentina"
+  "YPF": "Argentina",
+  "GH": "United States",
+  "ILMN": "United States",
+  "MYGN": "United States",
+  "NTRA": "United States",
+  "QGEN": "Netherlands",
+  "TXG": "United States",
+  "VCYT": "United States"
  },
  "regions": {
   "000660.KS": "Corea",
@@ -523,7 +530,14 @@
   "XEL": "USA",
   "XOM": "USA",
   "XPEV": "China",
-  "YPF": "Argentina"
+  "YPF": "Argentina",
+  "GH": "USA",
+  "ILMN": "USA",
+  "MYGN": "USA",
+  "NTRA": "USA",
+  "QGEN": "Europa",
+  "TXG": "USA",
+  "VCYT": "USA"
  },
  "groups": {
   "aeroespacial_defensa_aviacion": {
@@ -8166,7 +8180,7 @@
   "salud_farmaceutica_biotech": {
    "name": "Salud, farma y biotech",
    "notebook": "salud_farmaceutica_biotech.ipynb",
-   "notes": "JNJ: farma diversificada + medtech. TMO: herramientas de life sciences junto a DHR. NVO: GLP-1 junto a LLY.",
+   "notes": "JNJ: farma diversificada + medtech. TMO: herramientas de life sciences junto a DHR. NVO: GLP-1 junto a LLY. NTRA: diagnostica/genomica (grupo primario: diagnostico_genomica).",
    "tickers": [
     "UNH",
     "PFE",
@@ -8185,27 +8199,28 @@
     "IBB",
     "JNJ",
     "TMO",
-    "NVO"
+    "NVO",
+    "NTRA"
    ],
    "stats": {
-    "n": 18,
-    "ranked": 18,
+    "n": 19,
+    "ranked": 19,
     "unranked": 0,
-    "roic_wacc_cap_p95": 3.912778866525038,
+    "roic_wacc_cap_p95": 3.839315122819192,
     "group_means": {
-     "Market Cap": 292378253372.2353,
+     "Market Cap": 278614191616.0,
      "P/E": 35.73336071874999,
-     "EPS": 7.680588235294118,
+     "EPS": 7.1916666666666655,
      "EPS Growth": 1.2934375000000002,
-     "Debt to Equity": 115.208875,
-     "ROE": 0.24024812843749999,
-     "ROEvar": 0.0751670514489305,
-     "Roic/WACC": 1.8104339667636664
+     "Debt to Equity": 109.18335294117648,
+     "ROE": 0.21990823852941177,
+     "ROEvar": 0.07312520790301884,
+     "Roic/WACC": 1.7012098744471782
     },
     "byRegion": {
      "USA": {
-      "n": 14,
-      "ranked": 14
+      "n": 15,
+      "ranked": 15
      },
      "Europa": {
       "n": 3,
@@ -8222,20 +8237,21 @@
     "NVO": "Novo Nordisk A/S",
     "JNJ": "Johnson & Johnson",
     "AZN": "AstraZeneca PLC",
-    "GSK": "GSK plc",
     "UNH": "UnitedHealth Group Incorporated",
+    "GSK": "GSK plc",
     "IBB": "iShares Biotechnology ETF",
-    "TMO": "Thermo Fisher Scientific Inc.",
     "CVS": "CVS Health Corporation",
+    "TMO": "Thermo Fisher Scientific Inc.",
     "BMY": "Bristol-Myers Squibb Company",
     "ABBV": "AbbVie Inc.",
     "ABT": "Abbott Laboratories",
     "PFE": "Pfizer Inc.",
     "DHR": "Danaher Corporation",
     "MOH": "Molina Healthcare, Inc.",
+    "NTRA": "Natera, Inc.",
     "GILD": "Gilead Sciences, Inc.",
-    "MRK": "Merck & Co., Inc.",
-    "AMGN": "Amgen Inc."
+    "AMGN": "Amgen Inc.",
+    "MRK": "Merck & Co., Inc."
    },
    "ranking": [
     {
@@ -8243,7 +8259,7 @@
      "name": "Eli Lilly and Company",
      "country": "United States",
      "region": "USA",
-     "composite": 0.8105291339040062,
+     "composite": 0.7955733188570444,
      "rank": 1,
      "unranked": false,
      "lowCoverage": false,
@@ -8264,10 +8280,10 @@
       "P/E": 0.7361265921043512,
       "EPS": 1.0,
       "EPS Growth": 0.049213641986216645,
-      "Debt to Equity": 0.7808186673158646,
+      "Debt to Equity": 0.6969972051671398,
       "ROE": 1.0,
       "ROEvar": 0.926248900528446,
-      "Roic/WACC": 0.9125984596160951
+      "Roic/WACC": 0.9425962120671928
      },
      "imputed": {
       "Market Cap": false,
@@ -8287,7 +8303,7 @@
      "name": "Novo Nordisk A/S",
      "country": "Denmark",
      "region": "Europa",
-     "composite": 0.8008261552158076,
+     "composite": 0.7748108783251137,
      "rank": 2,
      "unranked": false,
      "lowCoverage": false,
@@ -8299,7 +8315,7 @@
       "Debt to Equity": 61.744,
       "ROE": 0.58384,
       "ROEvar": 0.06350420121739896,
-      "Roic/WACC": 3.912778866525038
+      "Roic/WACC": 3.839315122819192
      },
      "raw_wacc": 0.05267019741334503,
      "raw_roic": 0.2679964334740018,
@@ -8308,7 +8324,7 @@
       "P/E": 0.9937406320077465,
       "EPS": 0.20837017388741527,
       "EPS Growth": 0.03516522353772751,
-      "Debt to Equity": 0.9693562155049414,
+      "Debt to Equity": 0.8652951079421668,
       "ROE": 0.7451829700788337,
       "ROEvar": 0.8648586884717102,
       "Roic/WACC": 1.0
@@ -8331,7 +8347,7 @@
      "name": "Johnson & Johnson",
      "country": "United States",
      "region": "USA",
-     "composite": 0.6781408684301237,
+     "composite": 0.6656711467069485,
      "rank": 3,
      "unranked": false,
      "lowCoverage": false,
@@ -8352,10 +8368,10 @@
       "P/E": 0.7677286221469092,
       "EPS": 0.28617742410845864,
       "EPS Growth": 0.0,
-      "Debt to Equity": 0.9908567871483468,
+      "Debt to Equity": 0.8844875772980348,
       "ROE": 0.3914814955799346,
       "ROEvar": 0.9439689927433181,
-      "Roic/WACC": 0.5858217266766772
+      "Roic/WACC": 0.6564346303736914
      },
      "imputed": {
       "Market Cap": false,
@@ -8375,7 +8391,7 @@
      "name": "AstraZeneca PLC",
      "country": "United Kingdom",
      "region": "Europa",
-     "composite": 0.653788625066778,
+     "composite": 0.6467249508493875,
      "rank": 4,
      "unranked": false,
      "lowCoverage": false,
@@ -8396,54 +8412,10 @@
       "P/E": 0.8785125709302583,
       "EPS": 0.30032419687592105,
       "EPS Growth": 0.052571125640572536,
-      "Debt to Equity": 0.9554796103579936,
+      "Debt to Equity": 0.8529081666336569,
       "ROE": 0.414990308426561,
       "ROEvar": 0.9891087694698535,
-      "Roic/WACC": 0.40653947662922635
-     },
-     "imputed": {
-      "Market Cap": false,
-      "P/E": false,
-      "EPS": false,
-      "EPS Growth": false,
-      "Debt to Equity": false,
-      "ROE": false,
-      "ROEvar": false,
-      "Roic/WACC": false
-     },
-     "missing": [],
-     "notes": null
-    },
-    {
-     "ticker": "GSK",
-     "name": "GSK plc",
-     "country": "United Kingdom",
-     "region": "Europa",
-     "composite": 0.6360242204404981,
-     "rank": 5,
-     "unranked": false,
-     "lowCoverage": false,
-     "raw": {
-      "Market Cap": 97710292992.0,
-      "P/E": 16.891987,
-      "EPS": 2.87,
-      "EPS Growth": -0.233,
-      "Debt to Equity": 129.626,
-      "ROE": 0.2827,
-      "ROEvar": 0.04137764134840683,
-      "Roic/WACC": 2.5496637418066377
-     },
-     "raw_wacc": 0.06128648470638006,
-     "raw_roic": 0.15625992791864426,
-     "scores": {
-      "Market Cap": 0.07324305246657135,
-      "P/E": 0.9403515536110499,
-      "EPS": 0.17653993516062483,
-      "EPS Growth": 0.03207280438239972,
-      "Debt to Equity": 0.7601686271005198,
-      "ROE": 0.4675578279462203,
-      "ROEvar": 0.9136600119472207,
-      "Roic/WACC": 0.5945674845471134
+      "Roic/WACC": 0.4994354101976953
      },
      "imputed": {
       "Market Cap": false,
@@ -8463,8 +8435,8 @@
      "name": "UnitedHealth Group Incorporated",
      "country": "United States",
      "region": "USA",
-     "composite": 0.6329716855797785,
-     "rank": 6,
+     "composite": 0.6331618442474057,
+     "rank": 5,
      "unranked": false,
      "lowCoverage": false,
      "raw": {
@@ -8484,10 +8456,54 @@
       "P/E": 0.9162306390762243,
       "EPS": 0.6083112290008842,
       "EPS Growth": 0.07549920480650292,
-      "Debt to Equity": 0.9426014551483345,
+      "Debt to Equity": 0.8414124909222949,
       "ROE": 0.35234625189417573,
       "ROEvar": 0.948385614221176,
-      "Roic/WACC": 0.12863293082641664
+      "Roic/WACC": 0.2560699294471025
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": false,
+      "EPS": false,
+      "EPS Growth": false,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [],
+     "notes": null
+    },
+    {
+     "ticker": "GSK",
+     "name": "GSK plc",
+     "country": "United Kingdom",
+     "region": "Europa",
+     "composite": 0.6295282324901738,
+     "rank": 6,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 97710292992.0,
+      "P/E": 16.891987,
+      "EPS": 2.87,
+      "EPS Growth": -0.233,
+      "Debt to Equity": 129.626,
+      "ROE": 0.2827,
+      "ROEvar": 0.04137764134840683,
+      "Roic/WACC": 2.5496637418066377
+     },
+     "raw_wacc": 0.06128648470638006,
+     "raw_roic": 0.15625992791864426,
+     "scores": {
+      "Market Cap": 0.07324305246657135,
+      "P/E": 0.9403515536110499,
+      "EPS": 0.17653993516062483,
+      "EPS Growth": 0.03207280438239972,
+      "Debt to Equity": 0.678563962060694,
+      "ROE": 0.4675578279462203,
+      "ROEvar": 0.9136600119472207,
+      "Roic/WACC": 0.6640933760952736
      },
      "imputed": {
       "Market Cap": false,
@@ -8507,7 +8523,7 @@
      "name": "iShares Biotechnology ETF",
      "country": null,
      "region": "Otros",
-     "composite": 0.605647667820288,
+     "composite": 0.5953172844851705,
      "rank": 7,
      "unranked": false,
      "lowCoverage": true,
@@ -8524,14 +8540,14 @@
      "raw_wacc": null,
      "raw_roic": null,
      "scores": {
-      "Market Cap": 0.23966241286813153,
+      "Market Cap": 0.22789567760503984,
       "P/E": 0.8743819715511807,
-      "EPS": 0.3183197239992372,
+      "EPS": 0.30391001080656255,
       "EPS Growth": 0.09950686958826649,
-      "Debt to Equity": 0.8045969528787099,
-      "ROE": 0.42842085884103825,
-      "ROEvar": 0.9266289203069142,
-      "Roic/WACC": 0.3468000561633711
+      "Debt to Equity": 0.7347979992155309,
+      "ROE": 0.409669232266373,
+      "ROEvar": 0.9264389104176801,
+      "Roic/WACC": 0.397278781094842
      },
      "imputed": {
       "Market Cap": true,
@@ -8555,56 +8571,12 @@
      "notes": "Sin Market Cap (no num\u00e9rico); sin datos suficientes"
     },
     {
-     "ticker": "TMO",
-     "name": "Thermo Fisher Scientific Inc.",
-     "country": "United States",
-     "region": "USA",
-     "composite": 0.5806044263890211,
-     "rank": 8,
-     "unranked": false,
-     "lowCoverage": false,
-     "raw": {
-      "Market Cap": 266904813568.0,
-      "P/E": 37.99367,
-      "EPS": 18.96,
-      "EPS Growth": 0.065,
-      "Debt to Equity": 75.362,
-      "ROE": 0.13379,
-      "ROEvar": 0.002231020341364546,
-      "Roic/WACC": 0.7203151445743974
-     },
-     "raw_wacc": 0.09039868318065063,
-     "raw_roic": 0.0651155405446055,
-     "scores": {
-      "Market Cap": 0.21788546739046732,
-      "P/E": 0.7756766357527953,
-      "EPS": 0.6507515473032714,
-      "EPS Growth": 0.045237674500795196,
-      "Debt to Equity": 0.9273905017827262,
-      "ROE": 0.3302756339003697,
-      "ROEvar": 1.0,
-      "Roic/WACC": 0.05046274242615957
-     },
-     "imputed": {
-      "Market Cap": false,
-      "P/E": false,
-      "EPS": false,
-      "EPS Growth": false,
-      "Debt to Equity": false,
-      "ROE": false,
-      "ROEvar": false,
-      "Roic/WACC": false
-     },
-     "missing": [],
-     "notes": null
-    },
-    {
      "ticker": "CVS",
      "name": "CVS Health Corporation",
      "country": "United States",
      "region": "USA",
-     "composite": 0.5795136861306239,
-     "rank": 9,
+     "composite": 0.5841280147383527,
+     "rank": 8,
      "unranked": false,
      "lowCoverage": false,
      "raw": {
@@ -8624,10 +8596,10 @@
       "P/E": 1.0,
       "EPS": 0.345711759504863,
       "EPS Growth": 0.09950686958826649,
-      "Debt to Equity": 0.8720566527890343,
+      "Debt to Equity": 0.7784407253361503,
       "ROE": 0.3393564854976541,
       "ROEvar": 0.915618542661689,
-      "Roic/WACC": 0.02681837150135852
+      "Roic/WACC": 0.16690992385610784
      },
      "imputed": {
       "Market Cap": false,
@@ -8645,11 +8617,55 @@
      "notes": null
     },
     {
+     "ticker": "TMO",
+     "name": "Thermo Fisher Scientific Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.5831459697789325,
+     "rank": 9,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 266904813568.0,
+      "P/E": 37.99367,
+      "EPS": 18.96,
+      "EPS Growth": 0.065,
+      "Debt to Equity": 75.362,
+      "ROE": 0.13379,
+      "ROEvar": 0.002231020341364546,
+      "Roic/WACC": 0.7203151445743974
+     },
+     "raw_wacc": 0.09039868318065063,
+     "raw_roic": 0.0651155405446055,
+     "scores": {
+      "Market Cap": 0.21788546739046732,
+      "P/E": 0.7756766357527953,
+      "EPS": 0.6507515473032714,
+      "EPS Growth": 0.045237674500795196,
+      "Debt to Equity": 0.8278344446645101,
+      "ROE": 0.3302756339003697,
+      "ROEvar": 1.0,
+      "Roic/WACC": 0.1876155307734868
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": false,
+      "EPS": false,
+      "EPS Growth": false,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [],
+     "notes": null
+    },
+    {
      "ticker": "BMY",
      "name": "Bristol-Myers Squibb Company",
      "country": "United States",
      "region": "USA",
-     "composite": 0.5731185225118564,
+     "composite": 0.5764802046227963,
      "rank": 10,
      "unranked": false,
      "lowCoverage": false,
@@ -8670,10 +8686,10 @@
       "P/E": 0.9764862075095193,
       "EPS": 0.22487474211612143,
       "EPS Growth": 0.04157094893090652,
-      "Debt to Equity": 0.5696095259519942,
+      "Debt to Equity": 0.508461521533417,
       "ROE": 0.6126209750358355,
       "ROEvar": 0.9266289203069142,
-      "Roic/WACC": 0.40374374164587423
+      "Roic/WACC": 0.4969871577237953
      },
      "imputed": {
       "Market Cap": false,
@@ -8693,7 +8709,7 @@
      "name": "AbbVie Inc.",
      "country": "United States",
      "region": "USA",
-     "composite": 0.5707481285040026,
+     "composite": 0.5724250005870508,
      "rank": 11,
      "unranked": false,
      "lowCoverage": false,
@@ -8714,10 +8730,10 @@
       "P/E": 0.6822757427560433,
       "EPS": 0.26348364279398767,
       "EPS Growth": 1.0,
-      "Debt to Equity": 0.8045969528787099,
-      "ROE": 0.42842085884103825,
+      "Debt to Equity": 0.7347979992155309,
+      "ROE": 0.409669232266373,
       "ROEvar": 0.20889720658030486,
-      "Roic/WACC": 0.3468000561633711
+      "Roic/WACC": 0.4471210153012521
      },
      "imputed": {
       "Market Cap": false,
@@ -8740,7 +8756,7 @@
      "name": "Abbott Laboratories",
      "country": "United States",
      "region": "USA",
-     "composite": 0.5562870873813033,
+     "composite": 0.5544682555286011,
      "rank": 12,
      "unranked": false,
      "lowCoverage": false,
@@ -8761,10 +8777,10 @@
       "P/E": 0.7518370587522181,
       "EPS": 0.17094017094017097,
       "EPS Growth": 0.022928079165930374,
-      "Debt to Equity": 0.9719601975944753,
+      "Debt to Equity": 0.8676195506260865,
       "ROE": 0.29117725755018187,
       "ROEvar": 0.9871568877839401,
-      "Roic/WACC": 0.17775465006758287
+      "Roic/WACC": 0.29908629951455845
      },
      "imputed": {
       "Market Cap": false,
@@ -8784,7 +8800,7 @@
      "name": "Pfizer Inc.",
      "country": "United States",
      "region": "USA",
-     "composite": 0.554043630893256,
+     "composite": 0.5516882098634793,
      "rank": 13,
      "unranked": false,
      "lowCoverage": false,
@@ -8805,10 +8821,10 @@
       "P/E": 0.77347833070238,
       "EPS": 0.11229000884173299,
       "EPS Growth": 0.038655239441597454,
-      "Debt to Equity": 0.9408141064951634,
+      "Debt to Equity": 0.8398170154706103,
       "ROE": 0.248123889145647,
       "ROEvar": 0.9477814426779348,
-      "Roic/WACC": 0.23296728825662397
+      "Roic/WACC": 0.34743654688843184
      },
      "imputed": {
       "Market Cap": false,
@@ -8828,7 +8844,7 @@
      "name": "Danaher Corporation",
      "country": "United States",
      "region": "USA",
-     "composite": 0.542256739530869,
+     "composite": 0.5441040171176035,
      "rank": 14,
      "unranked": false,
      "lowCoverage": false,
@@ -8849,10 +8865,10 @@
       "P/E": 0.7668284996756104,
       "EPS": 0.2699675803124079,
       "EPS Growth": 0.05827001236967662,
-      "Debt to Equity": 1.0,
+      "Debt to Equity": 0.8926492594793248,
       "ROE": 0.28245596619002583,
       "ROEvar": 0.9984811095004463,
-      "Roic/WACC": 0.0
+      "Roic/WACC": 0.14342481358451623
      },
      "imputed": {
       "Market Cap": false,
@@ -8872,7 +8888,7 @@
      "name": "Molina Healthcare, Inc.",
      "country": "United States",
      "region": "USA",
-     "composite": 0.5172321244158101,
+     "composite": 0.5181094587307508,
      "rank": 15,
      "unranked": false,
      "lowCoverage": false,
@@ -8893,10 +8909,10 @@
       "P/E": 0.7933158091411974,
       "EPS": 0.07191276156793398,
       "EPS Growth": 0.019438063262060434,
-      "Debt to Equity": 0.8666699537446495,
+      "Debt to Equity": 0.7736322924231421,
       "ROE": 0.19633076805575453,
       "ROEvar": 0.9532494813788974,
-      "Roic/WACC": 0.18296745951359705
+      "Roic/WACC": 0.30365120774018417
      },
      "imputed": {
       "Market Cap": false,
@@ -8914,12 +8930,59 @@
      "notes": null
     },
     {
+     "ticker": "NTRA",
+     "name": "Natera, Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.5123185127392864,
+     "rank": 16,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 44625141760.0,
+      "P/E": null,
+      "EPS": -1.12,
+      "EPS Growth": null,
+      "Debt to Equity": 12.775,
+      "ROE": -0.10553,
+      "ROEvar": 0.036285873437846845,
+      "Roic/WACC": 0.0
+     },
+     "raw_wacc": 0.13858484892906073,
+     "raw_roic": -0.33230045732568486,
+     "scores": {
+      "Market Cap": 0.02786117813248091,
+      "P/E": 0.7933158091411974,
+      "EPS": 0.05894488653109343,
+      "EPS Growth": 0.09950686958826649,
+      "Debt to Equity": 1.0,
+      "ROE": 0.1096432070717284,
+      "ROEvar": 0.9248901812250797,
+      "Roic/WACC": 0.0
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": true,
+      "EPS": false,
+      "EPS Growth": true,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [
+      "P/E",
+      "EPS Growth"
+     ],
+     "notes": null
+    },
+    {
      "ticker": "GILD",
      "name": "Gilead Sciences, Inc.",
      "country": "United States",
      "region": "USA",
-     "composite": 0.44870833696908785,
-     "rank": 16,
+     "composite": 0.4497652482024169,
+     "rank": 17,
      "unranked": false,
      "lowCoverage": false,
      "raw": {
@@ -8939,10 +9002,10 @@
       "P/E": 0.7933158091411974,
       "EPS": 0.0,
       "EPS Growth": 0.03335394946103552,
-      "Debt to Equity": 0.5357146158895296,
+      "Debt to Equity": 0.4782052551660395,
       "ROE": 0.0,
       "ROEvar": 0.0,
-      "Roic/WACC": 0.533055278115653
+      "Roic/WACC": 0.6102265351866609
      },
      "imputed": {
       "Market Cap": false,
@@ -8960,55 +9023,11 @@
      "notes": null
     },
     {
-     "ticker": "MRK",
-     "name": "Merck & Co., Inc.",
-     "country": "United States",
-     "region": "USA",
-     "composite": 0.41376347833404914,
-     "rank": 17,
-     "unranked": false,
-     "lowCoverage": false,
-     "raw": {
-      "Market Cap": 338700107776.0,
-      "P/E": 137.39,
-      "EPS": 1.0,
-      "EPS Growth": -0.124,
-      "Debt to Equity": 119.928,
-      "ROE": 0.05057,
-      "ROEvar": 0.09084125784800162,
-      "Roic/WACC": 2.826707269672332
-     },
-     "raw_wacc": 0.05556959228738584,
-     "raw_roic": 0.1570789704914811,
-     "scores": {
-      "Market Cap": 0.2792624239199317,
-      "P/E": 0.0,
-      "EPS": 0.12142646625405247,
-      "EPS Growth": 0.036888142781410144,
-      "Debt to Equity": 0.7900543292357851,
-      "ROE": 0.2535539618266628,
-      "ROEvar": 0.8045653328214286,
-      "Roic/WACC": 0.6769687816611297
-     },
-     "imputed": {
-      "Market Cap": false,
-      "P/E": false,
-      "EPS": false,
-      "EPS Growth": false,
-      "Debt to Equity": false,
-      "ROE": false,
-      "ROEvar": false,
-      "Roic/WACC": false
-     },
-     "missing": [],
-     "notes": null
-    },
-    {
      "ticker": "AMGN",
      "name": "Amgen Inc.",
      "country": "United States",
      "region": "USA",
-     "composite": 0.40434344962164104,
+     "composite": 0.42959649480644674,
      "rank": 18,
      "unranked": false,
      "lowCoverage": false,
@@ -9032,7 +9051,51 @@
       "Debt to Equity": 0.0,
       "ROE": 0.9292799503287559,
       "ROEvar": 0.8492027353919607,
-      "Roic/WACC": 0.13806064540619986
+      "Roic/WACC": 0.26432587133022856
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": false,
+      "EPS": false,
+      "EPS Growth": false,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [],
+     "notes": null
+    },
+    {
+     "ticker": "MRK",
+     "name": "Merck & Co., Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.4044170922900459,
+     "rank": 19,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 338700107776.0,
+      "P/E": 137.39,
+      "EPS": 1.0,
+      "EPS Growth": -0.124,
+      "Debt to Equity": 119.928,
+      "ROE": 0.05057,
+      "ROEvar": 0.09084125784800162,
+      "Roic/WACC": 2.826707269672332
+     },
+     "raw_wacc": 0.05556959228738584,
+     "raw_roic": 0.1570789704914811,
+     "scores": {
+      "Market Cap": 0.2792624239199317,
+      "P/E": 0.0,
+      "EPS": 0.12142646625405247,
+      "EPS Growth": 0.036888142781410144,
+      "Debt to Equity": 0.7052414119407584,
+      "ROE": 0.2535539618266628,
+      "ROEvar": 0.8045653328214286,
+      "Roic/WACC": 0.736252998059897
      },
      "imputed": {
       "Market Cap": false,
@@ -12104,6 +12167,379 @@
      "notes": null
     }
    ]
+  },
+  "diagnostico_genomica": {
+   "name": "Diagn\u00f3stico y gen\u00f3mica",
+   "notebook": null,
+   "notes": "Grupo NUEVO (sin notebook): NTRA (Panorama NIPT, Signatera MRD, Prospera) no encajaba en farma tradicional. GH (liquid biopsy/MRD directa via Guardant Reveal), MYGN (genetica hereditaria), VCYT (diagnostico genomico), ILMN (plataforma de secuenciacion y proveedora), QGEN (sample/assays) y TXG (single-cell/spatial) como comps directas. EXAS (Exact Sciences) esta deslistada en Yahoo (404) y no se puede fetchear; LH/DGX (labs de referencia) solo entran como comps de valuacion (multiplos rentables).",
+   "tickers": [
+    "NTRA",
+    "GH",
+    "MYGN",
+    "VCYT",
+    "ILMN",
+    "QGEN",
+    "TXG"
+   ],
+   "stats": {
+    "n": 7,
+    "ranked": 7,
+    "unranked": 0,
+    "roic_wacc_cap_p95": 0.9739175985441624,
+    "group_means": {
+     "Market Cap": 17973758829.714287,
+     "P/E": 29.195248333333332,
+     "EPS": 0.3614285714285713,
+     "EPS Growth": 0.3083333333333334,
+     "Debt to Equity": 37.2475,
+     "ROE": -0.010705001000000002,
+     "ROEvar": 0.07629842692579836,
+     "Roic/WACC": 0.3302817769722937
+    },
+    "byRegion": {
+     "USA": {
+      "n": 6,
+      "ranked": 6
+     },
+     "Europa": {
+      "n": 1,
+      "ranked": 1
+     }
+    }
+   },
+   "names": {
+    "VCYT": "Veracyte, Inc.",
+    "QGEN": "Qiagen N.V.",
+    "NTRA": "Natera, Inc.",
+    "TXG": "10x Genomics, Inc.",
+    "ILMN": "Illumina, Inc.",
+    "GH": "Guardant Health, Inc.",
+    "MYGN": "Myriad Genetics, Inc."
+   },
+   "ranking": [
+    {
+     "ticker": "VCYT",
+     "name": "Veracyte, Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.7877633016783306,
+     "rank": 1,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 2672634112.0,
+      "P/E": 21.506493,
+      "EPS": 1.54,
+      "EPS Growth": 0.646,
+      "Debt to Equity": 2.842,
+      "ROE": 0.094280005,
+      "ROEvar": 0.006080758152970894,
+      "Roic/WACC": 0.46852813765969503
+     },
+     "raw_wacc": 0.16467207011208113,
+     "raw_roic": 0.0771534983341801,
+     "scores": {
+      "Market Cap": 0.048457259705384795,
+      "P/E": 1.0,
+      "EPS": 0.5500526870389885,
+      "EPS Growth": 1.0,
+      "Debt to Equity": 1.0,
+      "ROE": 0.6837916532664117,
+      "ROEvar": 0.9986087526698715,
+      "Roic/WACC": 0.4810757484617417
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": false,
+      "EPS": false,
+      "EPS Growth": false,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [],
+     "notes": null
+    },
+    {
+     "ticker": "QGEN",
+     "name": "Qiagen N.V.",
+     "country": "Netherlands",
+     "region": "Europa",
+     "composite": 0.6439702717092264,
+     "rank": 2,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 9955196928.0,
+      "P/E": 26.059458,
+      "EPS": 1.85,
+      "EPS Growth": -0.188,
+      "Debt to Equity": 47.435,
+      "ROE": 0.108059995,
+      "ROEvar": 0.00554206871154868,
+      "Roic/WACC": 0.9739175985441624
+     },
+     "raw_wacc": 0.07248500890745511,
+     "raw_roic": 0.07383732938654826,
+     "scores": {
+      "Market Cap": 0.2136361766952174,
+      "P/E": 0.7540706003753733,
+      "EPS": 0.5827186512118019,
+      "EPS Growth": 0.0,
+      "Debt to Equity": 0.40544252153275906,
+      "ROE": 0.7027663455250456,
+      "ROEvar": 1.0,
+      "Roic/WACC": 1.0
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": false,
+      "EPS": false,
+      "EPS Growth": false,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [],
+     "notes": null
+    },
+    {
+     "ticker": "NTRA",
+     "name": "Natera, Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.5362582850519706,
+     "rank": 3,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 44625141760.0,
+      "P/E": null,
+      "EPS": -1.12,
+      "EPS Growth": null,
+      "Debt to Equity": 12.775,
+      "ROE": -0.10553,
+      "ROEvar": 0.036285873437846845,
+      "Roic/WACC": 0.0
+     },
+     "raw_wacc": 0.13858484892906073,
+     "raw_roic": -0.33230045732568486,
+     "scores": {
+      "Market Cap": 1.0,
+      "P/E": 0.5846902001251242,
+      "EPS": 0.2697576396206533,
+      "EPS Growth": 0.5951239008792966,
+      "Debt to Equity": 0.8675635316391563,
+      "ROE": 0.4086584089700734,
+      "ROEvar": 0.9205994531273328,
+      "Roic/WACC": 0.0
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": true,
+      "EPS": false,
+      "EPS Growth": true,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [
+      "P/E",
+      "EPS Growth"
+     ],
+     "notes": null
+    },
+    {
+     "ticker": "TXG",
+     "name": "10x Genomics, Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.5202978404289533,
+     "rank": 4,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 9281052672.0,
+      "P/E": null,
+      "EPS": -0.52,
+      "EPS Growth": null,
+      "Debt to Equity": 9.044,
+      "ROE": -0.082650006,
+      "ROEvar": 0.0069498544218535895,
+      "Roic/WACC": 0.0
+     },
+     "raw_wacc": 0.16386552699370788,
+     "raw_roic": -0.2592585231955539,
+     "scores": {
+      "Market Cap": 0.1983456229554889,
+      "P/E": 0.5846902001251242,
+      "EPS": 0.3329820864067439,
+      "EPS Growth": 0.5951239008792966,
+      "Debt to Equity": 0.9173088717634197,
+      "ROE": 0.4401635729817592,
+      "ROEvar": 0.9963641795063146,
+      "Roic/WACC": 0.0
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": true,
+      "EPS": false,
+      "EPS Growth": true,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [
+      "P/E",
+      "EPS Growth"
+     ],
+     "notes": null
+    },
+    {
+     "ticker": "ILMN",
+     "name": "Illumina, Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.46822893429382473,
+     "rank": 5,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 35156267008.0,
+      "P/E": 40.019794,
+      "EPS": 5.81,
+      "EPS Growth": 0.467,
+      "Debt to Equity": 73.545,
+      "ROE": 0.32391998,
+      "ROEvar": 0.03027303009671271,
+      "Roic/WACC": 0.8695267026021986
+     },
+     "raw_wacc": 0.12566777219591227,
+     "raw_roic": 0.10927148358087585,
+     "scores": {
+      "Market Cap": 0.7852324084027881,
+      "P/E": 0.0,
+      "EPS": 1.0,
+      "EPS Growth": 0.7853717026378897,
+      "Debt to Equity": 0.057318471507426416,
+      "ROE": 1.0,
+      "ROEvar": 0.9361285346380978,
+      "Roic/WACC": 0.8928134206651466
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": false,
+      "EPS": false,
+      "EPS Growth": false,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [],
+     "notes": null
+    },
+    {
+     "ticker": "GH",
+     "name": "Guardant Health, Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.3643527408425981,
+     "rank": 6,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 23589814272.0,
+      "P/E": null,
+      "EPS": -3.68,
+      "EPS Growth": null,
+      "Debt to Equity": null,
+      "ROE": null,
+      "ROEvar": 0.39274097271407754,
+      "Roic/WACC": 0.0
+     },
+     "raw_wacc": 0.1347604714322572,
+     "raw_roic": -0.19161370134496092,
+     "scores": {
+      "Market Cap": 0.5228887548541955,
+      "P/E": 0.5846902001251242,
+      "EPS": 0.0,
+      "EPS Growth": 0.5951239008792966,
+      "Debt to Equity": 0.5412722327404602,
+      "ROE": 0.5392299967905483,
+      "ROEvar": 0.0,
+      "Roic/WACC": 0.0
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": true,
+      "EPS": false,
+      "EPS Growth": true,
+      "Debt to Equity": true,
+      "ROE": true,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [
+      "P/E",
+      "EPS Growth",
+      "Debt to Equity",
+      "ROE"
+     ],
+     "notes": null
+    },
+    {
+     "ticker": "MYGN",
+     "name": "Myriad Genetics, Inc.",
+     "country": "United States",
+     "region": "USA",
+     "composite": 0.24393719325109317,
+     "rank": 7,
+     "unranked": false,
+     "lowCoverage": false,
+     "raw": {
+      "Market Cap": 536205056.0,
+      "P/E": null,
+      "EPS": -1.35,
+      "EPS Growth": null,
+      "Debt to Equity": 77.844,
+      "ROE": -0.40230998,
+      "ROEvar": 0.0562164309455782,
+      "Roic/WACC": 0.0
+     },
+     "raw_wacc": 0.1170801360058395,
+     "raw_roic": -0.09465473418182566,
+     "scores": {
+      "Market Cap": 0.0,
+      "P/E": 0.5846902001251242,
+      "EPS": 0.24552160168598525,
+      "EPS Growth": 0.5951239008792966,
+      "Debt to Equity": 0.0,
+      "ROE": 0.0,
+      "ROEvar": 0.8691257601449757,
+      "Roic/WACC": 0.0
+     },
+     "imputed": {
+      "Market Cap": false,
+      "P/E": true,
+      "EPS": false,
+      "EPS Growth": true,
+      "Debt to Equity": false,
+      "ROE": false,
+      "ROEvar": false,
+      "Roic/WACC": false
+     },
+     "missing": [
+      "P/E",
+      "EPS Growth"
+     ],
+     "notes": null
+    }
+   ]
   }
  },
  "companies": {
@@ -13543,6 +13979,55 @@
     "autos_electricos_movilidad"
    ],
    "primary": "autos_electricos_movilidad",
+   "dashboard": false
+  },
+  "NTRA": {
+   "groups": [
+    "salud_farmaceutica_biotech",
+    "diagnostico_genomica"
+   ],
+   "primary": "diagnostico_genomica"
+  },
+  "GH": {
+   "groups": [
+    "diagnostico_genomica"
+   ],
+   "primary": "diagnostico_genomica",
+   "dashboard": false
+  },
+  "ILMN": {
+   "groups": [
+    "diagnostico_genomica"
+   ],
+   "primary": "diagnostico_genomica",
+   "dashboard": false
+  },
+  "MYGN": {
+   "groups": [
+    "diagnostico_genomica"
+   ],
+   "primary": "diagnostico_genomica",
+   "dashboard": false
+  },
+  "QGEN": {
+   "groups": [
+    "diagnostico_genomica"
+   ],
+   "primary": "diagnostico_genomica",
+   "dashboard": false
+  },
+  "TXG": {
+   "groups": [
+    "diagnostico_genomica"
+   ],
+   "primary": "diagnostico_genomica",
+   "dashboard": false
+  },
+  "VCYT": {
+   "groups": [
+    "diagnostico_genomica"
+   ],
+   "primary": "diagnostico_genomica",
    "dashboard": false
   }
  }

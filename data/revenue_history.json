@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T22:47:22Z",
+ "generatedAt": "2027-01-02T01:59:00Z",
  "periods": 5,
  "companies": {
   "META": {
@@ -332,7 +332,7 @@
    "source": "SEC EDGAR XBRL companyfacts (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, USD; 10-K/20-F)",
    "accn": [
     "0001730168-22-000118",
-    "0001730168-25-000121"
+    "0001730168-26-000094"
    ],
    "note": "Broadcom fiscal years end on the Sunday closest to 31 October (FY2020 ended 2020-11-01, FY2025 on 2025-11-02). Growth is partly inorganic: VMware (closed 2023-11-22, ~$69B) added ~$13-14B of annual infrastructure-software revenue from FY2024; FY2025 also reflects the AI ASIC/networking ramp. Organic semiconductor growth is lower than the headline CAGR."
   },
@@ -1374,7 +1374,7 @@
    "source": "SEC EDGAR XBRL companyfacts (us-gaap:Revenues, USD; 10-K/20-F)",
    "accn": [
     "0001558370-22-018703",
-    "0001104659-25-122321"
+    "0001104659-26-138268"
    ]
   },
   "GE": {
@@ -1463,7 +1463,7 @@
    "source": "SEC EDGAR XBRL companyfacts (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, USD; 10-K/20-F)",
    "accn": [
     "0000006951-22-000043",
-    "0001628280-25-056742"
+    "0001628280-26-078645"
    ]
   },
   "ANET": {
@@ -1969,6 +1969,29 @@
     "0001193125-23-169510",
     "0001193125-25-143137"
    ]
+  },
+  "NTRA": {
+   "start": "FY2020",
+   "end": "FY2025",
+   "startEnd": "2020-12-31",
+   "endEnd": "2025-12-31",
+   "currency": "USD",
+   "values": {
+    "FY2020": 391005000,
+    "FY2021": 625486000,
+    "FY2022": 820222000,
+    "FY2023": 1082571000,
+    "FY2024": 1696911000,
+    "FY2025": 2306113000
+   },
+   "cagr5": 0.4260660951037234,
+   "definition": "Total revenue as reported",
+   "source": "SEC EDGAR XBRL companyfacts (us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax, USD; 10-K/20-F)",
+   "accn": [
+    "0001558370-23-002460",
+    "0001104659-26-020881"
+   ],
+   "note": "Almost entirely organic hypergrowth: Panorama NIPT share gains, Signatera MRD adoption (covered lives and ASP expansion) and Prospera transplant volumes; FY2020 ($391M) predates the Signatera commercial ramp. Yahoo labels NTRA revenue 'Operating Revenue'."
   },
   "GGAL": {
    "start": "FY2020",
